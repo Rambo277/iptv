@@ -1,55 +1,3247 @@
 #EXTM3U
-#EXTINF:0,HUSTLER HD  BY_https://iptv8.blogspot.com
-http://188.35.9.26:2030/udp/047c
-#EXTINF:1980,Black playboy 
-http://188.35.9.12:21101/udp/127h
-#EXTINF:-1,ADULT XXX BY_https://iptv8.blogspot.com
-http://v2.14mp4.com:80/av-hls/20160713/m146/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m147/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m49/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m50/index.m3u8
-#EXTINF:-1,ADULT XXX BY_https://iptv8.blogspot.com
-http://v2.14mp4.com:80/av-hls/20160713/m132/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m133/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m134/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m1/index.m3u8
-#EXTINF:-1,ADULT XXX BY_https://iptv8.blogspot.com
-http://v2.14mp4.com:80/av-hls/20160713/m127/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m128/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m129/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m137/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m130/index.m3u8
-#EXTINF:-1,ADULT XXX BY_https://iptv8.blogspot.com
-http://v2.14mp4.com:80/av-hls/20160713/m131/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m30/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m32/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m31/index.m3u8
-#EXTINF:-1,ADULT XXX BY_https://iptv8.blogspot.com
-http://v2.14mp4.com:80/av-hls/20160713/m135/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m136/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m138/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m33/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m34/index.m3u8
-#EXTINF:-1,ADULT XXX BY_https://iptv8.blogspot.com
-http://v2.14mp4.com:80/av-hls/20160713/m35/index.m3u8
-#EXTINF:-1,ADULT XXX
-http://v2.14mp4.com:80/av-hls/20160713/m22/index.m3u8
-#EXTINF:-1,ADULT XXX BY_https://iptv8.blogspot.com
-http://v2.14mp4.com:80/av-hls/20160713/m23/index.m3u8
+
+#EXTINF:-1,########## United Kingdom ##########
+http://mytv.fun:8080/jwsklm718/r39146cno8/6668
+#EXTINF:-1,------- UK Sports -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/15576
+#EXTINF:-1,Sky Sports Main Event FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683736
+#EXTINF:-1,Sky Sports Main Event HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683737
+#EXTINF:-1,Sky Sports Main Event VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683738
+#EXTINF:-1,Sky Sports Premier League FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683787
+#EXTINF:-1,Sky Sports Premier League HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683791
+#EXTINF:-1,Sky Sports Premier League VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683793
+#EXTINF:-1,Sky Sports Football FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683759
+#EXTINF:-1,Sky Sports Football HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683762
+#EXTINF:-1,Sky Sports Football VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683761
+#EXTINF:-1,Sky Sports Cricket FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683765
+#EXTINF:-1,Sky Sports Cricket HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683766
+#EXTINF:-1,Sky Sports Cricket VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683767
+#EXTINF:-1,Sky Sports Golf FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671391
+#EXTINF:-1,Sky Sports Golf HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15704
+#EXTINF:-1,Sky Sports Golf UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9536
+#EXTINF:-1,Sky Sports Racing FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683768
+#EXTINF:-1,Sky Sports Racing HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683769
+#EXTINF:-1,Sky Sports Racing VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683771
+#EXTINF:-1,Sky Sports F1 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683751
+#EXTINF:-1,Sky Sports F1 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683752
+#EXTINF:-1,Sky Sports F1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683753
+#EXTINF:-1,Sky Sports Action FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/674009
+#EXTINF:-1,Sky Sports Action HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/674010
+#EXTINF:-1,Sky Sports Action UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/674011
+#EXTINF:-1,Sky Sports Arena FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682023
+#EXTINF:-1,Sky Sports Arena HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/7926
+#EXTINF:-1,Sky Sports News FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683756
+#EXTINF:-1,Sky Sports News HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683757
+#EXTINF:-1,Sky Sports News VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683758
+#EXTINF:-1,Sky Sports Mix FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683754
+#EXTINF:-1,Sky Sports Mix HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683755
+#EXTINF:-1,Sky Sports Mix VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683824
+#EXTINF:-1,Sky Sports Box Office FHD [Match Time] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/679092
+#EXTINF:-1,MUTV FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671393
+#EXTINF:-1,MUTV HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15813
+#EXTINF:-1,MUTV HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6582
+#EXTINF:-1,Eleven Sports 1 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682019
+#EXTINF:-1,Liverpool FC VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/656978
+#EXTINF:-1,BT Sport 1 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683851
+#EXTINF:-1,BT Sport 1 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/677901
+#EXTINF:-1,BT Sport 1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683852
+#EXTINF:-1,BT Sport 2 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683854
+#EXTINF:-1,BT Sport 2 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/677902
+#EXTINF:-1,BT Sport 2 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683855
+#EXTINF:-1,BT Sport 3 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683856
+#EXTINF:-1,BT Sport 3 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683857
+#EXTINF:-1,BT Sport 3 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/677903
+#EXTINF:-1,BT Sport Extra 1 [Match Time] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683826
+#EXTINF:-1,BT Sport Extra 2 [Match Time] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683827
+#EXTINF:-1,BT Sport Extra 3 [Match Time] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683829
+#EXTINF:-1,BT Sport Extra 4 [Match Time] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683830
+#EXTINF:-1,BT Sport Extra 5 [Match Time] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683831
+#EXTINF:-1,BT Sport Extra 6 [Match Time] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683832
+#EXTINF:-1,BT Sport ESPN FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683992
+#EXTINF:-1,BT Sport ESPN HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683993
+#EXTINF:-1,BT Sport ESPN VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683994
+#EXTINF:-1,Eurosport 1 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671327
+#EXTINF:-1,Eurosport 1 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6609
+#EXTINF:-1,EuroSport 2 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671328
+#EXTINF:-1,EuroSport 2 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671398
+#EXTINF:-1,Box Nation HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671396
+#EXTINF:-1,Box Nation UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15783
+#EXTINF:-1,Fight Network UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15747
+#EXTINF:-1,Eir Sports 1 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683868
+#EXTINF:-1,Eir Sports HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683870
+#EXTINF:-1,Eir Sports VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683871
+#EXTINF:-1,Eir Sports 2 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683872
+#EXTINF:-1,Eir Sports 2 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683873
+#EXTINF:-1,Premier Sports 1 FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683997
+#EXTINF:-1,Premier Sports 1 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683998
+#EXTINF:-1,Premier Sports 1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683999
+#EXTINF:-1,Premier Sports 2 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/684000
+#EXTINF:-1,Premier Sports 2 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/684002
+#EXTINF:-1,Premier Sports 2 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/684003
+#EXTINF:-1,Free Sports FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671331
+#EXTINF:-1,LA LIGA FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683833
+#EXTINF:-1,LA LIGA HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682914
+#EXTINF:-1,FreeSports HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/641400
+#EXTINF:-1,Racing FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683772
+#EXTINF:-1,Racing HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683773
+#EXTINF:-1,Racing VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683774
+#EXTINF:-1,BBC Red Button VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683780
+#EXTINF:-1,SPFL Hearts TV [Match Time] HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/678726
+#EXTINF:-1,Rangers TV [Match Time] HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/678724
+#EXTINF:-1,Celtic FC TV [Match Time] HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/678725
+#EXTINF:-1,------- UK BBC National -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/671696
+#EXTINF:-1,BBC One FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671711
+#EXTINF:-1,BBC One HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/656966
+#EXTINF:-1,BBC Two FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671712
+#EXTINF:-1,BBC Two HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/656954
+#EXTINF:-1,BBC Four FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671388
+#EXTINF:-1,BBC Four HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6656
+#EXTINF:-1,BBC News FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683843
+#EXTINF:-1,BBC News HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671407
+#EXTINF:-1,BBC Parliament UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9546
+#EXTINF:-1,BBC Alba VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9549
+#EXTINF:-1,CBBC FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9550
+#EXTINF:-1,CBeebies HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671713
+#EXTINF:-1,------- UK BBC Regional -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/671697
+#EXTINF:-1,BBC One [Northern Ireland] HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683781
+#EXTINF:-1,BBC One [Scotland] FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/673869
+#EXTINF:-1,BBC One [Scotland] HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671363
+#EXTINF:-1,BBC One [Scotland] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9553
+#EXTINF:-1,BBC One [Wales] FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9554
+#EXTINF:-1,BBC Two [Scotland] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9551
+#EXTINF:-1,BBC Two [Northern Ireland] HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671369
+#EXTINF:-1,BBC Scotland FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671714
+#EXTINF:-1,------- UK BBC Local -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/671698
+#EXTINF:-1,BBC One [East Midlands] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683782
+#EXTINF:-1,BBC One [London] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683783
+#EXTINF:-1,BBC One [North West] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671360
+#EXTINF:-1,BBC One [South] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683784
+#EXTINF:-1,BBC One [South East] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683820
+#EXTINF:-1,BBC One [West] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683823
+#EXTINF:-1,BBC One [South West] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683822
+#EXTINF:-1,BBC One [Yorkshire & North Midlands] VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683785
+#EXTINF:-1,------- UK News -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/15574
+#EXTINF:-1,Euronews UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9545
+#EXTINF:-1,ABC News UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9535
+#EXTINF:-1,Al Jazeera News FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9531
+#EXTINF:-1,BBC News UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6655
+#EXTINF:-1,BBC World News HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671307
+#EXTINF:-1,CNN FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6630
+#EXTINF:-1,CNN HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15768
+#EXTINF:-1,Fox News HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6602
+#EXTINF:-1,France 24 English UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9532
+#EXTINF:-1,Sky News FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683844
+#EXTINF:-1,Sky News HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671411
+#EXTINF:-1,Sky News UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6548
+#EXTINF:-1,RTE News HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9503
+#EXTINF:-1,------- UK Movies -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/15575
+#EXTINF:-1,Sky Cinema Premiere FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671340
+#EXTINF:-1,Sky Cinema Premiere HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671389
+#EXTINF:-1,Sky Cinema Premiere UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6553
+#EXTINF:-1,Sky Cinema Select FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15711
+#EXTINF:-1,Sky Cinema Select HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6551
+#EXTINF:-1,Sky Cinema Hits FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683888
+#EXTINF:-1,Sky Cinema Hits HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683890
+#EXTINF:-1,Sky Cinema Hits VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683891
+#EXTINF:-1,Sky Cinema Greats FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683565
+#EXTINF:-1,Sky Cinema Animation FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671336
+#EXTINF:-1,Sky Cinema Family FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15715
+#EXTINF:-1,Sky Cinema Family HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6555
+#EXTINF:-1,Sky Cinema Disney FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/656994
+#EXTINF:-1,Sky Cinema Disney HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15717
+#EXTINF:-1,Sky Cinema Disney UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/7913
+#EXTINF:-1,Sky Cinema Action FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671337
+#EXTINF:-1,Sky Cinema Action HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15720
+#EXTINF:-1,Sky Cinema Action UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6558
+#EXTINF:-1,Sky Cinema Comedy FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683970
+#EXTINF:-1,Sky Cinema Comedy HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683972
+#EXTINF:-1,Sky Cinema Comedy VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683973
+#EXTINF:-1,Sky Cinema Thriller FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671343
+#EXTINF:-1,Sky Cinema Thriller HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15718
+#EXTINF:-1,Sky Cinema Thriller UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6549
+#EXTINF:-1,Sky Cinema Drama FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/656987
+#EXTINF:-1,Sky Cinema Drama HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15716
+#EXTINF:-1,Sky Cinema Drama VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6556
+#EXTINF:-1,Sky Cinema Sci-Fi & Horror FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671341
+#EXTINF:-1,Sky Cinema Sci-Fi & Horror HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15712
+#EXTINF:-1,Sky Cinema Sci-Fi & Horror UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6552
+#EXTINF:-1,Box Office 1 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683419
+#EXTINF:-1,Box Office 2 SD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683420
+#EXTINF:-1,Box Office 3 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683421
+#EXTINF:-1,Box Office 4 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683422
+#EXTINF:-1,Box Office 5 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683423
+#EXTINF:-1,Box Office 6 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683424
+#EXTINF:-1,Sky Witness FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6559
+#EXTINF:-1,Sky Witness UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/7912
+#EXTINF:-1,Sony Movies Classic UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6524
+#EXTINF:-1,True Movies 1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6523
+#EXTINF:-1,Sony Movies UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9528
+#EXTINF:-1,Film4 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/657009
+#EXTINF:-1,Film 4 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15746
+#EXTINF:-1,Film4 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6607
+#EXTINF:-1,Paramount FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671335
+#EXTINF:-1,TCM HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/676189
+#EXTINF:-1,TCM HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9511
+#EXTINF:-1,Talking Pictures TV UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683406
+#EXTINF:-1,------- UK Documentary -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/16206
+#EXTINF:-1,BBC Earth FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683390
+#EXTINF:-1,Animal Planet VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683892
+#EXTINF:-1,Animal Planet+1 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683893
+#EXTINF:-1,Crime & Investigation FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671392
+#EXTINF:-1,Crime & Investigation HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15766
+#EXTINF:-1,Crime & Investigation UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6627
+#EXTINF:-1,Crime & Investigation +1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683877
+#EXTINF:-1,Discovery Channel FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671421
+#EXTINF:-1,Discovery Channel HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15763
+#EXTINF:-1,Discovery History VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683794
+#EXTINF:-1,Discovery History UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6624
+#EXTINF:-1,Discovery History+1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683795
+#EXTINF:-1,Investigation Discovery UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9521
+#EXTINF:-1,Discovery Science HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6622
+#EXTINF:-1,Discovery Science+1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683779
+#EXTINF:-1,Discovery Shed HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6621
+#EXTINF:-1,Discovery Turbo UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6620
+#EXTINF:-1,Discovery Turbo +1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683876
+#EXTINF:-1,Discovery Home & Health +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15761
+#EXTINF:-1,History FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6597
+#EXTINF:-1,History HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/677938
+#EXTINF:-1,H2 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671406
+#EXTINF:-1,H2 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6596
+#EXTINF:-1,Home&Health +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15835
+#EXTINF:-1,Horse & Country UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9525
+#EXTINF:-1,National Geographic FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671383
+#EXTINF:-1,National Geographic HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6574
+#EXTINF:-1,National Geographic Wild HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15810
+#EXTINF:-1,National Geographic Wild UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6573
+#EXTINF:-1,Sky Documentaries HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/679807
+#EXTINF:-1,Love Nature HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683989
+#EXTINF:-1,Love Nature VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683990
+#EXTINF:-1,SKY Nature FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/676905
+#EXTINF:-1,Smithsonian Channel VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671348
+#EXTINF:-1,Travel Channel FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6526
+#EXTINF:-1,Travel Channel HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9517
+#EXTINF:-1,ID +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15834
+#EXTINF:-1,------- UK Entertainment -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/15573
+#EXTINF:-1,BBC Entertainment UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9548
+#EXTINF:-1,Virgin Media One FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683786
+#EXTINF:-1,Virgin Media One HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683845
+#EXTINF:-1,Virgin Media One VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/655123
+#EXTINF:-1,Virgin Media Two FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683846
+#EXTINF:-1,Virgin Media Two HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683847
+#EXTINF:-1,Virgin Media Two VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6667
+#EXTINF:-1,Virgin Media Three HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671353
+#EXTINF:-1,RTE One FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671349
+#EXTINF:-1,RTE One HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683969
+#EXTINF:-1,RTE One VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671377
+#EXTINF:-1,RTE Two FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671350
+#EXTINF:-1,RTE Two HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683974
+#EXTINF:-1,RTE Two UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671399
+#EXTINF:-1,RTE Jr VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15793
+#EXTINF:-1,RTE Jr UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9501
+#EXTINF:-1,ITV 1 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15731
+#EXTINF:-1,ITV 1 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15734
+#EXTINF:-1,ITV 1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6592
+#EXTINF:-1,ITV 1 [B] UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6587
+#EXTINF:-1,ITV 2 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15729
+#EXTINF:-1,ITV 2 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6591
+#EXTINF:-1,ITV 2 +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15730
+#EXTINF:-1,ITV 3 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15727
+#EXTINF:-1,ITV 3 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6590
+#EXTINF:-1,ITV 4 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15724
+#EXTINF:-1,ITV 4 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6589
+#EXTINF:-1,ITV Be HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15732
+#EXTINF:-1,ITV Be UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6588
+#EXTINF:-1,Bet UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6654
+#EXTINF:-1,Blaze VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15786
+#EXTINF:-1,CBS Justice UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6636
+#EXTINF:-1,CBS Drama VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6635
+#EXTINF:-1,CBS Reality UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6634
+#EXTINF:-1,Challenge UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9556
+#EXTINF:-1,Channel 4 FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683739
+#EXTINF:-1,Channel 4 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683740
+#EXTINF:-1,Channel 5 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6632
+#EXTINF:-1,Comedy Central FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683745
+#EXTINF:-1,Comedy Central HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683746
+#EXTINF:-1,Comedy Central+1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683976
+#EXTINF:-1,Comedy Central Extra UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15855
+#EXTINF:-1,Comedy Extra UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15856
+#EXTINF:-1,Eden FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683749
+#EXTINF:-1,Eden HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683750
+#EXTINF:-1,Dave FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683743
+#EXTINF:-1,Dave HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683744
+#EXTINF:-1,Dave ja vu UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15764
+#EXTINF:-1,Dmax VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6615
+#EXTINF:-1,Drama VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6614
+#EXTINF:-1,E! UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9516
+#EXTINF:-1,E4 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6613
+#EXTINF:-1,Fine Living UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15745
+#EXTINF:-1,Five UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6606
+#EXTINF:-1,Food Network UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6601
+#EXTINF:-1,Fox FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671330
+#EXTINF:-1,Fox UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6604
+#EXTINF:-1,Gold FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683848
+#EXTINF:-1,Gold UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6599
+#EXTINF:-1,Hillsong Channel HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/14174
+#EXTINF:-1,Horror Channel VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683748
+#EXTINF:-1,Lifetime FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671382
+#EXTINF:-1,London Live UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6583
+#EXTINF:-1,More4 +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15821
+#EXTINF:-1,More4 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6581
+#EXTINF:-1,PBS America UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9514
+#EXTINF:-1,Pick TV UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6569
+#EXTINF:-1,Quest FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683874
+#EXTINF:-1,Quest HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6567
+#EXTINF:-1,Quest VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15797
+#EXTINF:-1,Quest +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15796
+#EXTINF:-1,Quest Red UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15847
+#EXTINF:-1,Real Lives UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6564
+#EXTINF:-1,Really UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6565
+#EXTINF:-1,Rok TV UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/7827
+#EXTINF:-1,Rok TV VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683875
+#EXTINF:-1,S4C VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671381
+#EXTINF:-1,S4C UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9512
+#EXTINF:-1,Sky One FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6547
+#EXTINF:-1,Sky ONE HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15902
+#EXTINF:-1,Sky One VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15721
+#EXTINF:-1,Sky Two HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6532
+#EXTINF:-1,Sky Comedy FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/673300
+#EXTINF:-1,Sky Arts FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671378
+#EXTINF:-1,Sky Arts HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6561
+#EXTINF:-1,Sky Atlantic FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671400
+#EXTINF:-1,Sky Atlantic HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15900
+#EXTINF:-1,5Spike VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6531
+#EXTINF:-1,STV FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15854
+#EXTINF:-1,STV HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9557
+#EXTINF:-1,Syfy FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671403
+#EXTINF:-1,Syfy HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15886
+#EXTINF:-1,TG4 HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15881
+#EXTINF:-1,TG4 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6529
+#EXTINF:-1,TLC FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671404
+#EXTINF:-1,Sony Channel UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6525
+#EXTINF:-1,Sony Crime VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9526
+#EXTINF:-1,UTV HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/677059
+#EXTINF:-1,UTV UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15866
+#EXTINF:-1,Universal FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671379
+#EXTINF:-1,Universal VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6520
+#EXTINF:-1,Viceland HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/13219
+#EXTINF:-1,Watch FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671405
+#EXTINF:-1,Yesterday VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6516
+#EXTINF:-1,Yesterday +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15859
+#EXTINF:-1,4Seven FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671325
+#EXTINF:-1,4Seven VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15697
+#EXTINF:-1,5 USA VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683975
+#EXTINF:-1,5 Star UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6665
+#EXTINF:-1,5 Star +1 UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/11461
+#EXTINF:-1,AMC HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9515
+#EXTINF:-1,Alibi HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6663
+#EXTINF:-1,Alibi UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15693
+#EXTINF:-1,TBN VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15884
+#EXTINF:-1,Colors TV UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/16881
+#EXTINF:-1,Sony TV FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15897
+#EXTINF:-1,Sony Sab UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15895
+#EXTINF:-1,Star Gold FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683850
+#EXTINF:-1,Star Gold UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/656983
+#EXTINF:-1,Star Plus FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671347
+#EXTINF:-1,------- UK Family -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/15572
+#EXTINF:-1,Baby TV VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671394
+#EXTINF:-1,Boomerang HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6651
+#EXTINF:-1,Cartoon Network FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671326
+#EXTINF:-1,Cartoon Network HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15781
+#EXTINF:-1,CBeebies FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6637
+#EXTINF:-1,Nick Jr HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15806
+#EXTINF:-1,Nick Jr Peppa FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683407
+#EXTINF:-1,Nickelodeon FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6572
+#EXTINF:-1,Cartoonito UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6639
+#EXTINF:-1,Nicktoons UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6570
+#EXTINF:-1,POP VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15800
+#EXTINF:-1,POP +1 VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15876
+#EXTINF:-1,Tiny Pop VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9523
+#EXTINF:-1,CBBC HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/673868
+#EXTINF:-1,------- UK Music -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/16208
+#EXTINF:-1,Clubland TV VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15769
+#EXTINF:-1,4Music UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15698
+#EXTINF:-1,MTV FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683775
+#EXTINF:-1,MTV Music VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683776
+#EXTINF:-1,MTV Live FHD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/671334
+#EXTINF:-1,MTV Live HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9540
+#EXTINF:-1,MTV Hits VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683777
+#EXTINF:-1,MTV Base HD VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15818
+#EXTINF:-1,MTV Base VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9537
+#EXTINF:-1,MTV Classic VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683898
+#EXTINF:-1,MTV Club/MTV Dance UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683389
+#EXTINF:-1,MTV 90s UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15845
+#EXTINF:-1,MTV 80s UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/9509
+#EXTINF:-1,MTV 80s Classic UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683778
+#EXTINF:-1,Box Hits UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15785
+#EXTINF:-1,Capital TV UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/11459
+#EXTINF:-1,Kerrang TV UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15827
+#EXTINF:-1,Kiss UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15826
+#EXTINF:-1,Magic UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15824
+#EXTINF:-1,The Box UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/15880
+#EXTINF:-1,Trace Vault VIP UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/6528
+#EXTINF:-1,########## Adult ##########
+http://mytv.fun:8080/jwsklm718/r39146cno8/5537
+#EXTINF:-1,Penthouse Gold FHD (18+) US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13863
+#EXTINF:-1,Penthouse Quickies FHD (18+) US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13862
+#EXTINF:-1,Vivid RED FHD (18+) US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13864
+#EXTINF:-1,Redlight FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674061
+#EXTINF:-1,Dorcel FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5529
+#EXTINF:-1,EroX (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/13867
+#EXTINF:-1,EroXXX FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/13866
+#EXTINF:-1,Dusk (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19678
+#EXTINF:-1,Hustler FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674060
+#EXTINF:-1,Hustler (18+) US
+http://mytv.fun:8080/jwsklm718/r39146cno8/5525
+#EXTINF:-1,Maiden van Holland (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674125
+#EXTINF:-1,Balkan Erotik (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/13404
+#EXTINF:-1,Brazzers (18+) US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13403
+#EXTINF:-1,PlayBoy TV HD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19674
+#EXTINF:-1,Play Boy CA (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/17717
+#EXTINF:-1,PlayBoy TV (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19673
+#EXTINF:-1,Playboy (18+) ES
+http://mytv.fun:8080/jwsklm718/r39146cno8/5512
+#EXTINF:-1,Pink' o TV (18+) IT
+http://mytv.fun:8080/jwsklm718/r39146cno8/16348
+#EXTINF:-1,Pink Erotic 1 (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5521
+#EXTINF:-1,Pink Erotic 2 (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5520
+#EXTINF:-1,Pink Erotic 3 (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5519
+#EXTINF:-1,Pink Erotic 4 (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5518
+#EXTINF:-1,Pink Erotic 5 (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5517
+#EXTINF:-1,Pink Erotic 6 (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5516
+#EXTINF:-1,Pink Erotic 7 FHD (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5515
+#EXTINF:-1,Pink Erotic 8 (18+) EX-YU
+http://mytv.fun:8080/jwsklm718/r39146cno8/5514
+#EXTINF:-1,Porn 1 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5494
+#EXTINF:-1,Porn 2 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5493
+#EXTINF:-1,Porn 3 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5492
+#EXTINF:-1,Porn 4 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5491
+#EXTINF:-1,Porn 5 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5490
+#EXTINF:-1,Porn 6 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5489
+#EXTINF:-1,Porn 7 HD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5488
+#EXTINF:-1,Porn 8 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5487
+#EXTINF:-1,Porn 9 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5486
+#EXTINF:-1,Porn 10 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5485
+#EXTINF:-1,Primafila Hot Club 2 HD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5509
+#EXTINF:-1,Primafila Hot Club 3 HD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5508
+#EXTINF:-1,Primafila Hot Club 4 FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5507
+#EXTINF:-1,Primafila Hot Club 6 FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5505
+#EXTINF:-1,Primafila Hot Club 7 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5504
+#EXTINF:-1,Primafila Hot Club 8 FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5503
+#EXTINF:-1,Primafila Hot Club 9 FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5502
+#EXTINF:-1,Blacked FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5495
+#EXTINF:-1,Bunga Bunga (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5532
+#EXTINF:-1,ButGo (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19684
+#EXTINF:-1,Candy (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19683
+#EXTINF:-1,Centoxcento TV (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19682
+#EXTINF:-1,Cento Cento HD (18+) IT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5531
+#EXTINF:-1,Daughter Swap (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19680
+#EXTINF:-1,Dusk DeLuxe (18+) NL
+http://mytv.fun:8080/jwsklm718/r39146cno8/5528
+#EXTINF:-1,Desire FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5530
+#EXTINF:-1,Hot HD (18+) PT
+http://mytv.fun:8080/jwsklm718/r39146cno8/13397
+#EXTINF:-1,Hot (18+) PT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5526
+#EXTINF:-1,Dorcel (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19679
+#EXTINF:-1,Leo TV (18+) CZ
+http://mytv.fun:8080/jwsklm718/r39146cno8/16350
+#EXTINF:-1,Jasmin TV (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/16002
+#EXTINF:-1,Passie (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/13402
+#EXTINF:-1,O La La FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5523
+#EXTINF:-1,Moms Teach (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/13401
+#EXTINF:-1,Meiden van Holland Hard (18+) NL
+http://mytv.fun:8080/jwsklm718/r39146cno8/5524
+#EXTINF:-1,Penthouse FHD (18+) US
+http://mytv.fun:8080/jwsklm718/r39146cno8/5522
+#EXTINF:-1,Platinum FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5513
+#EXTINF:-1,Private (18+) NL
+http://mytv.fun:8080/jwsklm718/r39146cno8/5501
+#EXTINF:-1,Reality Kings (18+) US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13399
+#EXTINF:-1,Reality Sex (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19670
+#EXTINF:-1,Red Light (18+) NL
+http://mytv.fun:8080/jwsklm718/r39146cno8/5500
+#EXTINF:-1,SCT HD (18+) IT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5498
+#EXTINF:-1,Sext Senso (18+) IT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5497
+#EXTINF:-1,Sirina 1 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5536
+#EXTINF:-1,Sirina 2 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5535
+#EXTINF:-1,Sirina 3 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/5534
+#EXTINF:-1,Pleasure (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19672
+#EXTINF:-1,TGirls (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/13398
+#EXTINF:-1,Venus (18+) AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5496
+#EXTINF:-1,SuperOne HD (18+) HU
+http://mytv.fun:8080/jwsklm718/r39146cno8/16347
+#EXTINF:-1,Hot Club (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19687
+#EXTINF:-1,Babes 2 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19701
+#EXTINF:-1,Babes 17 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/19703
+#EXTINF:-1,Nubiles Casting (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/13400
+#EXTINF:-1,Erox (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/23177
+#EXTINF:-1,XXX Adult (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/23178
+#EXTINF:-1,Vivid TV CA-FR (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/53706
+#EXTINF:-1,ALBA XXX 1
+http://mytv.fun:8080/jwsklm718/r39146cno8/666419
+#EXTINF:-1,ALBA XXX 2
+http://mytv.fun:8080/jwsklm718/r39146cno8/666420
+#EXTINF:-1,ALBA XXX 3
+http://mytv.fun:8080/jwsklm718/r39146cno8/666421
+#EXTINF:-1,ALBA XXX 4
+http://mytv.fun:8080/jwsklm718/r39146cno8/666422
+#EXTINF:-1,ALBA XXX 5
+http://mytv.fun:8080/jwsklm718/r39146cno8/666423
+#EXTINF:-1,ALBA XXX 6
+http://mytv.fun:8080/jwsklm718/r39146cno8/666424
+#EXTINF:-1,Fake Agent HD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/666425
+#EXTINF:-1,Fake Agent 3 HD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/666427
+#EXTINF:-1,Fake Taxi HD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/666428
+#EXTINF:-1,Fake Taxi Female FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/666429
+#EXTINF:-1,Sext6senso (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/666430
+#EXTINF:-1,Free-XTV (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/666431
+#EXTINF:-1,Adult | Focus On Your Body 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664634.mp4
+#EXTINF:-1,Adult | Bathing With Her Boyfriend 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664635.mp4
+#EXTINF:-1,Adult | Balls To Her Wall 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664636.mp4
+#EXTINF:-1,Adult | Gingervitis 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664637.mp4
+#EXTINF:-1,Adult | Horny For The Holidays - Part 1 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664638.mp4
+#EXTINF:-1,Adult | Getting Good Vibes 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664639.mp4
+#EXTINF:-1,Adult | Helicockter Mom 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664640.mp4
+#EXTINF:-1,Adult | Load Size - Jordi's Max 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664641.mp4
+#EXTINF:-1,Adult | Lessons From the Champ 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664642.mp4
+#EXTINF:-1,Adult | Nailed Through The Wall 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664643.mp4
+#EXTINF:-1,Adult | Nurse's Orders 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664644.mp4
+#EXTINF:-1,Adult | Night Walk 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664645.mp4
+#EXTINF:-1,Adult | New To Nudism 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664646.mp4
+#EXTINF:-1,Adult | Serviced In Her Room 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664647.mp4
+#EXTINF:-1,Adult | Sweet And Sour 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664648.mp4
+#EXTINF:-1,Adult | Sex Tape Mistake 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664649.mp4
+#EXTINF:-1,Adult | Tennis Balls Deep 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664650.mp4
+#EXTINF:-1,Adult | A Fair Deal 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664877.mp4
+#EXTINF:-1,Adult | We'll Do That For You 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/664878.mp4
+#EXTINF:-1,Adult | A Very Neighborly Affair 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665112.mp4
+#EXTINF:-1,Adult | Bingo Bang 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665113.mp4
+#EXTINF:-1,Adult | Backyard Banging 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665114.mp4
+#EXTINF:-1,Adult | Behind Her Husbands Back 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665115.mp4
+#EXTINF:-1,Adult | Black Out 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665116.mp4
+#EXTINF:-1,Adult | Blindfolded Bride 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665117.mp4
+#EXTINF:-1,Adult | Cherie Peeping 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665118.mp4
+#EXTINF:-1,Adult | Desert Desires 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665119.mp4
+#EXTINF:-1,Adult | Day With A Pornstar - Angela White 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665120.mp4
+#EXTINF:-1,Adult | Eating Out for Thanksgiving 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665121.mp4
+#EXTINF:-1,Adult | En Suite Sneak 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665122.mp4
+#EXTINF:-1,Adult | Eyes On The Prize 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665123.mp4
+#EXTINF:-1,Adult | Fighting Foot Domination 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665124.mp4
+#EXTINF:-1,Adult | Here For My Boyfriend's Stuff 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665125.mp4
+#EXTINF:-1,Adult | I'm A Giver And A Taker 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665126.mp4
+#EXTINF:-1,Adult | Horny For The Holidays - Part 2 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665127.mp4
+#EXTINF:-1,Adult | I'm Your Biggest Fan 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665128.mp4
+#EXTINF:-1,Adult | Just Like That, Nurse 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665129.mp4
+#EXTINF:-1,Adult | Laying Pipe with the Bros 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665130.mp4
+#EXTINF:-1,Adult | Lingerie Rubdown 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665131.mp4
+#EXTINF:-1,Adult | Ladies, Twerk It Out! 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665132.mp4
+#EXTINF:-1,Adult | More Than Just A Pretty Face 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665133.mp4
+#EXTINF:-1,Adult | Pornstar Prey 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665134.mp4
+#EXTINF:-1,Adult | Peen-ata Pounding 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665135.mp4
+#EXTINF:-1,Adult | Sexercise 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665136.mp4
+#EXTINF:-1,Adult | The Temp's Crush 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665137.mp4
+#EXTINF:-1,Adult | Trippy Hula Hippie 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665138.mp4
+#EXTINF:-1,Adult | Upgrading My Room 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665139.mp4
+#EXTINF:-1,Adult | Marsha Raises the Bar FIRST ANAL 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665328.mp4
+#EXTINF:-1,Adult | Milf And Cookies 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665329.mp4
+#EXTINF:-1,Adult | Mom's Got A Meeting 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665330.mp4
+#EXTINF:-1,Adult | My Blindfolded Best Friend 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665331.mp4
+#EXTINF:-1,Adult | Naughty Date With The Neighbor 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665334.mp4
+#EXTINF:-1,Adult | Mom's Helping Hands 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665335.mp4
+#EXTINF:-1,Adult | Neon Rain 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665336.mp4
+#EXTINF:-1,Adult | Office 4-Play - Latina Edition 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665337.mp4
+#EXTINF:-1,Adult | Poolside Fucking 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665338.mp4
+#EXTINF:-1,Adult | Out Like A Light 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665339.mp4
+#EXTINF:-1,Adult | Put Your Body Into It 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665340.mp4
+#EXTINF:-1,Adult | Roadie Head 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665341.mp4
+#EXTINF:-1,Adult | Stepsibling Rivalry 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665342.mp4
+#EXTINF:-1,Adult | Shower Curtain Cock 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665343.mp4
+#EXTINF:-1,Adult | Size Stamina 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665344.mp4
+#EXTINF:-1,Adult | Something For My Husband 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665345.mp4
+#EXTINF:-1,Adult | The Voyeur Next Door - Part 3 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665346.mp4
+#EXTINF:-1,Adult | The Voyeur Next Door - Part 4 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665347.mp4
+#EXTINF:-1,Adult | Two Can Play At Paige's Game 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665348.mp4
+#EXTINF:-1,Adult | A Housewife Scorned - Brandi Love & Valentina Nappi
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665885.mp4
+#EXTINF:-1,Adult | AllOver30 19-12-30 Julia North Mature 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665886.mp4
+#EXTINF:-1,Adult | All Over 30 - Ella Knox & Mindi Mink 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665887.mp4
+#EXTINF:-1,Adult | AuntJudys 19-11-06 Natie Lotions Up And Masturbates In Red Lingerie
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665888.mp4
+#EXTINF:-1,Adult | Chanel Preston & Amarna Miller 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665889.mp4
+#EXTINF:-1,Adult | CzechEscortGirls 19-11-18 Ali Bordeaux 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665890.mp4
+#EXTINF:-1,Adult | CzechEscortGirls 19-12-02 Cayla Lyons 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665891.mp4
+#EXTINF:-1,Adult | Dominant Games - Vanna Bardot, Sovereign Syre & Sabina Rouge 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665892.mp4
+#EXTINF:-1,Adult | FinishHim 17-08-10 Bella Ink 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665893.mp4
+#EXTINF:-1,Adult | Fistful of Curves - Dido Angel & Angel Wicky 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665894.mp4
+#EXTINF:-1,Adult | Girl on Girl on Girl - Sovereign Syre, Penny Pax & Tia Kai 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665895.mp4
+#EXTINF:-1,Adult | Here She Comes - August Ames & Kendra James 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665896.mp4
+#EXTINF:-1,Adult | Lesbian Defloration - Arina Sunflower & Amy. Ledenez
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665897.mp4
+#EXTINF:-1,Adult | I'm Allergic to Clothes - India Summer & Gianna Dior 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665898.mp4
+#EXTINF:-1,Adult | JacquieEtMichelTV 19-12-30 Angela 20 Years 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665899.mp4
+#EXTINF:-1,Adult | Love Moms - Ilsa (50) & Lara 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665900.mp4
+#EXTINF:-1,Adult | OldYoungLesbianLove 19-11-18 Franny And Missy Luv Stylish And Dirty 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665901.mp4
+#EXTINF:-1,Adult | Pregnant Vicky - Me & My Bisexual Friend Going At It
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665902.mp4
+#EXTINF:-1,Adult | Part of Being a Woman - Karla Kush & Mona Wales 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665903.mp4
+#EXTINF:-1,Adult | Samantha Ryan & Siri 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665904.mp4
+#EXTINF:-1,Adult | Tied up Naked - Jessa Rhodes & Ryan Ryans 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665905.mp4
+#EXTINF:-1,Adult | The Daisy Chain - Alexis Fawx, Mindi Mink, Alex Grey & Jenna Foxx 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665906.mp4
+#EXTINF:-1,Adult | WankItNow 19-12-07 Natalia Forrest Trying On Lingerie
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665907.mp4
+#EXTINF:-1,Adult | WankItNow 19-12-06 Selene Second Thoughts 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665908.mp4
+#EXTINF:-1,Adult | vanessa 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/665909.mp4
+#EXTINF:-1,Adult | Assential Oil 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666022.mp4
+#EXTINF:-1,Adult | A Woman Scorned 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666023.mp4
+#EXTINF:-1,Adult | Bianca's Bangin' Bod 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666024.mp4
+#EXTINF:-1,Adult | Bronzing In The Batter's Booth 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666025.mp4
+#EXTINF:-1,Adult | Brook's Erotic Escape 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666026.mp4
+#EXTINF:-1,Adult | Classically Trained To Fuck 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666027.mp4
+#EXTINF:-1,Adult | Countdown To Cock 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666028.mp4
+#EXTINF:-1,Adult | Cock And Frisk 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666029.mp4
+#EXTINF:-1,Adult | Cum-Shot Caller 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666030.mp4
+#EXTINF:-1,Adult | Disciplining The Squirt 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666031.mp4
+#EXTINF:-1,Adult | Horny For The Holidays - Part 3 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666032.mp4
+#EXTINF:-1,Adult | Mutual Massage 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666033.mp4
+#EXTINF:-1,Adult | Professional Pussy Protection 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666034.mp4
+#EXTINF:-1,Adult | Teachers' Lounge 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666035.mp4
+#EXTINF:-1,Adult | Tied Up 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666036.mp4
+#EXTINF:-1,Adult | Working Late 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/666037.mp4
+#EXTINF:-1,Adult | An Eyeful Of Emma 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667323.mp4
+#EXTINF:-1,Adult | An Extra Buck 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667324.mp4
+#EXTINF:-1,Adult | Boss For A Day 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667325.mp4
+#EXTINF:-1,Adult | Boss Me Around 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667326.mp4
+#EXTINF:-1,Adult | Bubble Butt Bride 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667327.mp4
+#EXTINF:-1,Adult | Late Date 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667328.mp4
+#EXTINF:-1,Adult | Getting Even And Getting Laid 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667329.mp4
+#EXTINF:-1,Adult | Making Madison Wet 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667330.mp4
+#EXTINF:-1,Adult | Library Lechery 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667331.mp4
+#EXTINF:-1,Adult | Mom's Got New Boobs 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667332.mp4
+#EXTINF:-1,Adult | My Girlfriend's Girlfriend 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667333.mp4
+#EXTINF:-1,Adult | Obedience And Orgasms 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667334.mp4
+#EXTINF:-1,Adult | Robocock 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667335.mp4
+#EXTINF:-1,Adult | Snippity Snip 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667336.mp4
+#EXTINF:-1,Adult | Trading Up Times Two 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667337.mp4
+#EXTINF:-1,Adult | Stepmom's Got Game 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667338.mp4
+#EXTINF:-1,Adult | Anilos 20-01-15 Madison Missina Lesbian 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667356.mp4
+#EXTINF:-1,Adult | ClubSeventeen 20-01-16 Angel Wicky And  Mina B Lesbian 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667357.mp4
+#EXTINF:-1,Adult | BangBus 20-01-15 Binky Beaz 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667358.mp4
+#EXTINF:-1,Adult | FakeTaxi - Amber Deen 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667359.mp4
+#EXTINF:-1,Adult | FamilyScrew 19-12-25 Nasty Present For Youngest Son 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667360.mp4
+#EXTINF:-1,Adult | FamilyScrew 20-01-15 Brothers Hires Old And Young Strippers 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667361.mp4
+#EXTINF:-1,Adult | LilHumpers 19-04-23 Nicolette Shea Chronic Humping Syndrome 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667362.mp4
+#EXTINF:-1,Adult | Lesbea - Sarah Sultry And Soyivania 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667363.mp4
+#EXTINF:-1,Adult | LezCuties 20-01-15 Lingerie Models Magic 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667364.mp4
+#EXTINF:-1,Adult | LilHumpers 19-04-30 Ryan Keely Periscoping Peeper 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667365.mp4
+#EXTINF:-1,Adult | LilHumpers 19-05-07 London River Getting Off On Her Day Off 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667366.mp4
+#EXTINF:-1,Adult | LilHumpers 19-05-14 Sybil Stallone A Persistent Little Humper 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667367.mp4
+#EXTINF:-1,Adult | LilHumpers 19-05-28 Lexi Luna Pounding The Prankster 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667368.mp4
+#EXTINF:-1,Adult | LilHumpers 19-06-18 Dee Williams Road Rage Load 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667369.mp4
+#EXTINF:-1,Adult | LilHumpers 19-05-21 Eva Notty Busty Study Buddy 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667370.mp4
+#EXTINF:-1,Adult | LilHumpers 19-07-09 Aubrey Black Massage Switcheroo 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667371.mp4
+#EXTINF:-1,Adult | LilHumpers 19-08-06 Brittany Andrews Pounding The Panty Thief 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667372.mp4
+#EXTINF:-1,Adult | LilHumpers 19-08-20 Missy Martinez Hide And Peep 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667373.mp4
+#EXTINF:-1,Adult | LilHumpers 19-10-01 Dana Dearmond The Great MILF Hunt 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667374.mp4
+#EXTINF:-1,Adult | LilHumpers 19-12-03 Alena Croft Rickys Gang 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667375.mp4
+#EXTINF:-1,Adult | LilHumpers 19-09-17 Katie Morgan And Brandi Love Puzzled Over Pussy 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667376.mp4
+#EXTINF:-1,Adult | LilHumpers 20-01-07 Ryan Keely Window Washed 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667377.mp4
+#EXTINF:-1,Adult | PornMegaLoad 20-01-15 Ruby Oconnor Shower Time 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667378.mp4
+#EXTINF:-1,Adult | PublicAgent 20-01-16 Lenina Crowne 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667379.mp4
+#EXTINF:-1,Adult | Publicpickups -  Gina Ferocious Sneaky Street Fuck 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667380.mp4
+#EXTINF:-1,Adult | Anilos 16-08-05 Alex Black Pretty In Pink 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667550.mp4
+#EXTINF:-1,Adult | Desperate Amateurs Caramel 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667551.mp4
+#EXTINF:-1,Adult | Finish Him Jenni Noble 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667552.mp4
+#EXTINF:-1,Adult | Heavy On Hotties 20-01-17 Nadya Basinger Cougar Town 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667553.mp4
+#EXTINF:-1,Adult | Lesbea Alecia Fox And Leanne Lace 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667554.mp4
+#EXTINF:-1,Adult | Lesbea Jade Presley And Honour May 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667555.mp4
+#EXTINF:-1,Adult | Lesbea Lady Bug And Madison Mcqueen 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667556.mp4
+#EXTINF:-1,Adult | Lesbea Marilyn Sugar And Tiny Tina 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667557.mp4
+#EXTINF:-1,Adult | Lesbea Sarah Sultry And Soyivania 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667558.mp4
+#EXTINF:-1,Adult | Monsters Of Cock Khloe Kapri 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667559.mp4
+#EXTINF:-1,Adult | My Pervy Family Paisley Pepper 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667560.mp4
+#EXTINF:-1,Adult | Share My BF Aria Kai And Indica Flower Not My Legs Challenge 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667561.mp4
+#EXTINF:-1,Adult | My Pervy Family Tucker Stevens 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667562.mp4
+#EXTINF:-1,Adult | Trip For Fuck 19-05-14 Jaa 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667563.mp4
+#EXTINF:-1,Adult | TripForFuck - Gift 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667564.mp4
+#EXTINF:-1,Adult | Balled-Room Dancing 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667764.mp4
+#EXTINF:-1,Adult | A Slippery Situation 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667765.mp4
+#EXTINF:-1,Adult | An Extra Buck 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667766.mp4
+#EXTINF:-1,Adult | Big Tits Save Lives 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667767.mp4
+#EXTINF:-1,Adult | Assential Oil 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667768.mp4
+#EXTINF:-1,Adult | An Eyeful Of Emma 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667769.mp4
+#EXTINF:-1,Adult | Five-Star Dick 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667770.mp4
+#EXTINF:-1,Adult | Day With A Pornstar - Gina Valentina 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667771.mp4
+#EXTINF:-1,Adult | Don't Toy With My Ass 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667772.mp4
+#EXTINF:-1,Adult | Fill My Quota 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667773.mp4
+#EXTINF:-1,Adult | Game Over, Man 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667774.mp4
+#EXTINF:-1,Adult | A Woman Scorned 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667775.mp4
+#EXTINF:-1,Adult | Fucking Her Friend's Mom 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667776.mp4
+#EXTINF:-1,Adult | Boss For A Day 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667777.mp4
+#EXTINF:-1,Adult | Bronzing In The Batter's Booth 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667778.mp4
+#EXTINF:-1,Adult | Boss Me Around 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667779.mp4
+#EXTINF:-1,Adult | Brook's Erotic Escape 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667780.mp4
+#EXTINF:-1,Adult | Bubble Butt Bride 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667781.mp4
+#EXTINF:-1,Adult | Cock And Frisk 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667782.mp4
+#EXTINF:-1,Adult | Countdown To Cock 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667783.mp4
+#EXTINF:-1,Adult | Classically Trained To Fuck 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667784.mp4
+#EXTINF:-1,Adult | Cum-Shot Caller 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667785.mp4
+#EXTINF:-1,Adult | Getting Even And Getting Laid 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667786.mp4
+#EXTINF:-1,Adult | Covet Thy Neighbor's Ass 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667838.mp4
+#EXTINF:-1,Adult | Crawling To Another Cock 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667839.mp4
+#EXTINF:-1,Adult | Getting The Shot 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667840.mp4
+#EXTINF:-1,Adult | Feet First 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667841.mp4
+#EXTINF:-1,Adult | Honour's All In 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667842.mp4
+#EXTINF:-1,Adult | Horny For The Holidays - Part 3 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667843.mp4
+#EXTINF:-1,Adult | Late Date 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667844.mp4
+#EXTINF:-1,Adult | In The Pink 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667845.mp4
+#EXTINF:-1,Adult | Library Lechery 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667846.mp4
+#EXTINF:-1,Adult | Making Madison Wet 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667847.mp4
+#EXTINF:-1,Adult | Mom's Got New Boobs! 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667848.mp4
+#EXTINF:-1,Adult | My Girlfriend's Girlfriend 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667849.mp4
+#EXTINF:-1,Adult | Mutual Massage 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667850.mp4
+#EXTINF:-1,Adult | My Overly Anal Secretary 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667851.mp4
+#EXTINF:-1,Adult | Nothing Like A Good Book 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667852.mp4
+#EXTINF:-1,Adult | Not Too Sick For Dick 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667853.mp4
+#EXTINF:-1,Adult | Obedience And Orgasms 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667854.mp4
+#EXTINF:-1,Adult | Our Not-So-Timid Tenant 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667855.mp4
+#EXTINF:-1,Adult | Pussy Unlocked 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667856.mp4
+#EXTINF:-1,Adult | Read My Lips 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667857.mp4
+#EXTINF:-1,Adult | Sibling Rivalry 4 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667858.mp4
+#EXTINF:-1,Adult | Sex With The Therapist 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667859.mp4
+#EXTINF:-1,Adult | Snippity Snip 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667860.mp4
+#EXTINF:-1,Adult | Stretching Skylar Out 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667861.mp4
+#EXTINF:-1,Adult | Stepmom's Got Game 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667862.mp4
+#EXTINF:-1,Adult | Tats, Tits And Ass 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667863.mp4
+#EXTINF:-1,Adult | The Dommes Next Door - Double Dommed 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667864.mp4
+#EXTINF:-1,Adult | Teachers' Lounge 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667865.mp4
+#EXTINF:-1,Adult | Stuck In The Copier 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667866.mp4
+#EXTINF:-1,Adult | Slutty Surveillance 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667867.mp4
+#EXTINF:-1,Adult | Track And Feel Her 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667868.mp4
+#EXTINF:-1,Adult | Trading Up Times Two 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667869.mp4
+#EXTINF:-1,Adult | Working Her Ass Off 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667870.mp4
+#EXTINF:-1,Adult | The Trip - Part 1 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667871.mp4
+#EXTINF:-1,Adult | Tied Up 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667872.mp4
+#EXTINF:-1,Adult | Working Late 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667873.mp4
+#EXTINF:-1,Adult | Yes, In Front of My Salad 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667874.mp4
+#EXTINF:-1,Adult | Robocock 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/667875.mp4
+#EXTINF:-1,Adult | AllOver30 20-01-06 Sofie Marie 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668060.mp4
+#EXTINF:-1,Adult | AllOver30 20-01-25 Jessie G 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668061.mp4
+#EXTINF:-1,Adult | AllOver30 20-01-07 Tiffany Cane Ladies In Action 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668062.mp4
+#EXTINF:-1,Adult | AmateriPremium 17-07-06 Foxy Sanie 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668063.mp4
+#EXTINF:-1,Adult | Anilos 16-08-05 Alex Black Pretty In Pink 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668064.mp4
+#EXTINF:-1,Adult | Anilos 20-01-10 Lira Kissy Lip Gloss Love 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668065.mp4
+#EXTINF:-1,Adult | BlowBangGirls 19-11-08 Tee 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668066.mp4
+#EXTINF:-1,Adult | BlowBangGirls 19-11-15 Melody 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668067.mp4
+#EXTINF:-1,Adult | BlowBangGirls 19-11-28 Girls Want BBC OnBlack Friday 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668068.mp4
+#EXTINF:-1,Adult | EuroGirlsOnGirls 20-01-27 Katy Rose And Inna Innaki Lesbian Dildo Fucking 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668069.mp4
+#EXTINF:-1,Adult | FamilyScrew 19-12-25 Nasty Present For Youngest Son 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668070.mp4
+#EXTINF:-1,Adult | FamilyScrew 20-01-15 Brothers Hires Old And Young Strippers 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668071.mp4
+#EXTINF:-1,Adult | FinishHim Jenni Noble 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668072.mp4
+#EXTINF:-1,Adult | GrandMams 19-04-23 The Triangle Of Mature Love 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668073.mp4
+#EXTINF:-1,Adult | GrandMams 19-08-20 Amanda And Her Young Secret Lover 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668074.mp4
+#EXTINF:-1,Adult | GrandMams 19-10-08 Young Gigolo Fucks Horny Granny 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668075.mp4
+#EXTINF:-1,Adult | GrandMams 19-10-29 Three Old Lesbians Sharing Their Toys 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668076.mp4
+#EXTINF:-1,Adult | GrandMams 19-11-05 Mature Danny Visits A Secret Sex Club 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668077.mp4
+#EXTINF:-1,Adult | Lesbea Alecia Fox And Leanne Lace 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668078.mp4
+#EXTINF:-1,Adult | Lesbea Jade Presley And Honour May 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668079.mp4
+#EXTINF:-1,Adult | Lesbea Lady Bug And Madison Mcqueen 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668080.mp4
+#EXTINF:-1,Adult | Lesbea Marilyn Sugar And Tiny Tina 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668081.mp4
+#EXTINF:-1,Adult | Lesbea - Sarah Sultry And Soyivania 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668082.mp4
+#EXTINF:-1,Adult | Lesbea Sarah Sultry And Soyivania 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668083.mp4
+#EXTINF:-1,Adult | LezCuties 20-01-15 Lingerie Models Magic 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668084.mp4
+#EXTINF:-1,Adult | MagmaFilm 20-01-28 Dacada Mature Homemade Threesome 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668085.mp4
+#EXTINF:-1,Adult | PornMegaLoad 20-01-15 Ruby Oconnor Shower Time 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668086.mp4
+#EXTINF:-1,Adult | PublicAgent 20-01-28 Tori Cummings 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668087.mp4
+#EXTINF:-1,Adult | Welivetogether  Karlee Grey And Abella Danger Take Them Off 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668088.mp4
+#EXTINF:-1,Adult | All Sex Casino 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668099.avi
+#EXTINF:-1,Adult | Grand Mams 19-04-23 The Triangle Of Mature Love 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668100.mp4
+#EXTINF:-1,Adult | Casting AllaItaliana - Debby Love 01-06-17 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668101.mp4
+#EXTINF:-1,Adult | Grand Mams 19-08-20 Amanda And Her Young Secret Lover 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668102.mp4
+#EXTINF:-1,Adult |  ExposedCasting - Ukrainian and Italian Ivana Sugar & Silvia Dellai audition for threesome 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668103.mp4
+#EXTINF:-1,Adult | Grand Mams 19-10-08 Young Gigolo Fucks Horny Granny 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668104.mp4
+#EXTINF:-1,Adult | Incesti Italian 22 Non dirlo a papa 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668105.avi
+#EXTINF:-1,Adult | Grand Mams 19-10-29 Three Old Lesbians Sharing Their Toys 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668106.mp4
+#EXTINF:-1,Adult | Magma Film 20-01-28 Dacada Mature Homemade Threesome 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668107.mp4
+#EXTINF:-1,Adult | My Italian Muse Abella Danger And Valentina Nappi 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668108.mp4
+#EXTINF:-1,Adult | My Pervy Family Paisley Pepper 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668109.mp4
+#EXTINF:-1,Adult | My Pervy Family Tucker Stevens 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668110.mp4
+#EXTINF:-1,Adult | Public Agent 20-01-28 Tori Cummings 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668111.mp4
+#EXTINF:-1,Adult | Storia di un vero Incesto all italiana 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668112.avi
+#EXTINF:-1,Adult | Lesbea Alecia Fox And Leanne Lace 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668113.mp4
+#EXTINF:-1,Adult | Lesbea Jade Presley And Honour May 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668114.mp4
+#EXTINF:-1,Adult | Lesbea Lady Bug And Madison Mcqueen 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668115.mp4
+#EXTINF:-1,Adult | All Over30 20-01-25 Jessie G 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668116.mp4
+#EXTINF:-1,Adult | Lesbea Marilyn Sugar And Tiny Tina 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668117.mp4
+#EXTINF:-1,Adult | Lesbea Sarah Sultry And Soyivania 
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668118.mp4
+#EXTINF:-1,AST 1 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/672082
+#EXTINF:-1,AST 2 (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/672084
+#EXTINF:-1,Lalkan Erotic (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674059
+#EXTINF:-1,Fake Taxi Hd (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674062
+#EXTINF:-1,Legal Porno Hd (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674063
+#EXTINF:-1,Venus (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674064
+#EXTINF:-1,Max Lesbian Channel (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674065
+#EXTINF:-1,Max Big Dick (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674066
+#EXTINF:-1,Max Big Tits (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674067
+#EXTINF:-1,Max Blonde (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674068
+#EXTINF:-1,Max Blowjob (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674069
+#EXTINF:-1,Max Brunette (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674070
+#EXTINF:-1,Max Compilation (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674071
+#EXTINF:-1,Max Fetish (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674072
+#EXTINF:-1,Max Hardcore (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674074
+#EXTINF:-1,Max Interracial (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674075
+#EXTINF:-1,Max Milf (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674076
+#EXTINF:-1,Max Russian (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674077
+#EXTINF:-1,Max Live Cams (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674078
+#EXTINF:-1,PassionXXX (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674118
+#EXTINF:-1,xxx1 (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674119
+#EXTINF:-1,xxx2 (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674120
+#EXTINF:-1,Stars XXX (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674121
+#EXTINF:-1,Super One (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674122
+#EXTINF:-1,Sexx1 (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674123
+#EXTINF:-1,Redlight HD (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674124
+#EXTINF:-1,Hot Club 1 (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674126
+#EXTINF:-1,Hot Club 2 (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674127
+#EXTINF:-1,Dreamporn (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674128
+#EXTINF:-1,EROXXX HD (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674129
+#EXTINF:-1,SeXtreme (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674130
+#EXTINF:-1,Balkan Erotic (+18)
+http://mytv.fun:8080/jwsklm718/r39146cno8/674131
+#EXTINF:-1,Emanuelle FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/680091
+#EXTINF:-1,Nuart TV (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/680092
+#EXTINF:-1,Orgy Channel FHD (18+)
+http://mytv.fun:8080/jwsklm718/r39146cno8/680239
+#EXTINF:-1,########## Sports ##########
+http://mytv.fun:8080/jwsklm718/r39146cno8/5427
+#EXTINF:-1,------- SuperSport AF -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/682923
+#EXTINF:-1,SuperSport Variety 1 HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678020
+#EXTINF:-1,SuperSport Variety 2 HD AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678021
+#EXTINF:-1,SuperSport Variety 3 HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678022
+#EXTINF:-1,SuperSport Variety 4 HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678023
+#EXTINF:-1,SuperSport Football HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678024
+#EXTINF:-1,SuperSport Action FHD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/683568
+#EXTINF:-1,SuperSport Motorsport HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678025
+#EXTINF:-1,SuperSport Rugby HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678026
+#EXTINF:-1,SuperSport Tennis HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678027
+#EXTINF:-1,SuperSport Golf HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678028
+#EXTINF:-1,SuperSport Premier League HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678029
+#EXTINF:-1,SuperSport La Liga HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/683001
+#EXTINF:-1,SuperSport PSL HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678030
+#EXTINF:-1,SuperSport Grandstand HD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/678031
+#EXTINF:-1,SuperSport MáXimo HD AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/682919
+#EXTINF:-1,SuperSport Blitz FHD VIP AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/682921
+#EXTINF:-1,------- AFL & Optus Sports -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/683279
+#EXTINF:-1,Optus Sport [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683977
+#EXTINF:-1,Optus 2 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683987
+#EXTINF:-1,Optus 3 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683979
+#EXTINF:-1,Optus 4 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683980
+#EXTINF:-1,Optus 5 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683981
+#EXTINF:-1,Optus 6 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683982
+#EXTINF:-1,Optus 7 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683983
+#EXTINF:-1,Optus 8 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683984
+#EXTINF:-1,Optus 9 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683985
+#EXTINF:-1,Optus 10 [Match Time] HD VIP AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683986
+#EXTINF:-1,AFL 1 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683270
+#EXTINF:-1,AFL 2 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683271
+#EXTINF:-1,AFL 3 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683272
+#EXTINF:-1,AFL 4 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683273
+#EXTINF:-1,AFL 5 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683274
+#EXTINF:-1,AFL 6 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683275
+#EXTINF:-1,AFL 7 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683276
+#EXTINF:-1,AFL 8 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683277
+#EXTINF:-1,AFL 9 [Match Time] HD AU
+http://mytv.fun:8080/jwsklm718/r39146cno8/683278
+#EXTINF:-1,-------  beIN Sports AR -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/682924
+#EXTINF:-1,beIN Sports FHD News AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/676904
+#EXTINF:-1,beIN Sports 1 FHD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682932
+#EXTINF:-1,beIN Sports 1 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5482
+#EXTINF:-1,beIN Sports 1 HD VIP AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/678748
+#EXTINF:-1,beIN Sports 2 FHD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682933
+#EXTINF:-1,beIN Sports 2 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5481
+#EXTINF:-1,beIN Sports 3 FHD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682934
+#EXTINF:-1,beIN Sports 3 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5480
+#EXTINF:-1,beIN Sports 4 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5479
+#EXTINF:-1,beIN Sports 5 FHD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682935
+#EXTINF:-1,beIN Sports 5 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5478
+#EXTINF:-1,beIN Sports 6 FHD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/54777
+#EXTINF:-1,beIN Sports 7 FHD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/683135
+#EXTINF:-1,beIN Sports 7 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5476
+#EXTINF:-1,beIN Sports 8 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53432
+#EXTINF:-1,beIN Sports 9 FHD VIP AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682936
+#EXTINF:-1,beIN Sports 9 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5474
+#EXTINF:-1,beIN Sports 10 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5473
+#EXTINF:-1,beIN Sports 11 FHD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/683410
+#EXTINF:-1,beIN Sports 11 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/667466
+#EXTINF:-1,beIN Sports 12 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/54715
+#EXTINF:-1,------- beIN Sports US -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/682938
+#EXTINF:-1,beIN Sports HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682942
+#EXTINF:-1,beIN Sports Xtra HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678746
+#EXTINF:-1,beIN Sports Espanol HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678747
+#EXTINF:-1,------- beIN Sports TR -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/682925
+#EXTINF:-1,beIN Sports Haber HD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682950
+#EXTINF:-1,beIN Sports 1 HD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682946
+#EXTINF:-1,beIN Sports 2 FHD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682947
+#EXTINF:-1,beIN Sports 3 VIP TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682948
+#EXTINF:-1,beIN Sports 4 FHD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682949
+#EXTINF:-1,beIN Sports Max 1 HD VIP TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682953
+#EXTINF:-1,beIN Sports Max 2 HD VIP TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682954
+#EXTINF:-1,------- beIN Sports FR -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/682926
+#EXTINF:-1,beIN Sports 1 HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682943
+#EXTINF:-1,beIN Sports 2 HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682944
+#EXTINF:-1,beIN Sports 3 SD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682945
+#EXTINF:-1,beIN Sports Max 4 HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5470
+#EXTINF:-1,beIN Sports Max 5 FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53604
+#EXTINF:-1,beIN Sports Max 6 FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/625242
+#EXTINF:-1,beIN Sports Max 7 FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/54678
+#EXTINF:-1,beIN Sports Max 8 FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5466
+#EXTINF:-1,------- RMC Sports FR -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/682960
+#EXTINF:-1,RMC Sport 1 FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682956
+#EXTINF:-1,RMC Sport 1 HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/625226
+#EXTINF:-1,RMC Sport 2 FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682957
+#EXTINF:-1,RMC Sport 2 HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682955
+#EXTINF:-1,RMC Sport 3 FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682958
+#EXTINF:-1,RMC Sport 3 HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/625233
+#EXTINF:-1,RMC Sport 4 FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682959
+#EXTINF:-1,RMC Sport 4 HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682961
+#EXTINF:-1,RMC Sport 5 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682962
+#EXTINF:-1,RMC Sport 6 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682963
+#EXTINF:-1,RMC Sport 7 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682964
+#EXTINF:-1,RMC Sport 8 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682965
+#EXTINF:-1,RMC Sport 9 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682967
+#EXTINF:-1,RMC Sport 10 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682966
+#EXTINF:-1,RMC Sport 11 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682968
+#EXTINF:-1,RMC Sport 12 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682969
+#EXTINF:-1,RMC Sport 13 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682970
+#EXTINF:-1,RMC Sport 14 [Match Time] FHD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682971
+#EXTINF:-1,------- Global Sports EN -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/683570
+#EXTINF:-1,Sky Sports Main Event FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682993
+#EXTINF:-1,WWE Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683002
+#EXTINF:-1,Sky Sports Mix FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/683003
+#EXTINF:-1,Premier Sports 1 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682991
+#EXTINF:-1,Premier Sports 2 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682992
+#EXTINF:-1,Eir Sports 1 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682994
+#EXTINF:-1,Eir Sports 2 HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682995
+#EXTINF:-1,Sky Sports Cricket HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/5438
+#EXTINF:-1,Sky Sports Golf HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/5396
+#EXTINF:-1,Liverpool FC TV FHD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/5425
+#EXTINF:-1,NBA TV HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/5450
+#EXTINF:-1,Freesports HD UK
+http://mytv.fun:8080/jwsklm718/r39146cno8/682990
+#EXTINF:-1,------- Global Sports AR -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/683571
+#EXTINF:-1,AD Sports 1 HD ARB
+http://mytv.fun:8080/jwsklm718/r39146cno8/682978
+#EXTINF:-1,AD Sports 2 HD ARB
+http://mytv.fun:8080/jwsklm718/r39146cno8/682979
+#EXTINF:-1,AD Sports 3 HD ARB
+http://mytv.fun:8080/jwsklm718/r39146cno8/682973
+#EXTINF:-1,AD Sports 4 FHD ARB
+http://mytv.fun:8080/jwsklm718/r39146cno8/5404
+#EXTINF:-1,AD Sports 5 HD ARB
+http://mytv.fun:8080/jwsklm718/r39146cno8/682974
+#EXTINF:-1,Dubai Sports 1 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682975
+#EXTINF:-1,Dubai Sports 2 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682976
+#EXTINF:-1,Sharjah Sport HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682977
+#EXTINF:-1,Yas Sport HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682972
+#EXTINF:-1,OSN Sport 4 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5447
+#EXTINF:-1,DMC Sports AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5403
+#EXTINF:-1,------- Global Sports TR -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/683572
+#EXTINF:-1,TRT Spor 1 FHD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/683139
+#EXTINF:-1,TRT Spor 2 FHD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/683140
+#EXTINF:-1,Tivibuspor 2 HD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/678942
+#EXTINF:-1,Tivibuspor 1 HD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5439
+#EXTINF:-1,Tivibuspor 3 HD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/682980
+#EXTINF:-1,Smart Sport 1 HD TR
+http://mytv.fun:8080/jwsklm718/r39146cno8/5446
+#EXTINF:-1,------- Global Sports -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/682927
+#EXTINF:-1,Telefoot Stadium HD FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/679093
+#EXTINF:-1,Eleven Pro League 1 FHD BE
+http://mytv.fun:8080/jwsklm718/r39146cno8/683252
+#EXTINF:-1,Eleven Pro League 2 FHD BE
+http://mytv.fun:8080/jwsklm718/r39146cno8/683253
+#EXTINF:-1,Sport TV1 FHD PT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5442
+#EXTINF:-1,Sport TV2 FHD PT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5441
+#EXTINF:-1,Sport TV3 FHD PT 
+http://mytv.fun:8080/jwsklm718/r39146cno8/5440
+#EXTINF:-1,Kombat Sport HD PT
+http://mytv.fun:8080/jwsklm718/r39146cno8/682981
+#EXTINF:-1,Real Madrid TV ES
+http://mytv.fun:8080/jwsklm718/r39146cno8/5402
+#EXTINF:-1,Digi Sport 1 FHD RO
+http://mytv.fun:8080/jwsklm718/r39146cno8/5454
+#EXTINF:-1,Digi Sport 2 HD RO
+http://mytv.fun:8080/jwsklm718/r39146cno8/5453
+#EXTINF:-1,Digi Sport 3 HD RO
+http://mytv.fun:8080/jwsklm718/r39146cno8/5452
+#EXTINF:-1,Digi Sport 4 HD RO
+http://mytv.fun:8080/jwsklm718/r39146cno8/682989
+#EXTINF:-1,Africa Sports TV HD AF
+http://mytv.fun:8080/jwsklm718/r39146cno8/682988
+#EXTINF:-1,Star Sports 1 FHD VIP IN
+http://mytv.fun:8080/jwsklm718/r39146cno8/5431
+#EXTINF:-1,TEN Sports FHD IN
+http://mytv.fun:8080/jwsklm718/r39146cno8/5433
+#EXTINF:-1,Star Sports 2 FHD IN
+http://mytv.fun:8080/jwsklm718/r39146cno8/5430
+#EXTINF:-1,Star Sports 3 HD IN
+http://mytv.fun:8080/jwsklm718/r39146cno8/5429
+#EXTINF:-1,Willow Cricket HD IN
+http://mytv.fun:8080/jwsklm718/r39146cno8/5437
+#EXTINF:-1,Sony Six SD IN
+http://mytv.fun:8080/jwsklm718/r39146cno8/5436
+#EXTINF:-1,GEO Super HD PK
+http://mytv.fun:8080/jwsklm718/r39146cno8/5434
+#EXTINF:-1,PTV Sports HD PK
+http://mytv.fun:8080/jwsklm718/r39146cno8/5435
+#EXTINF:-1,FightBox FHD PL
+http://mytv.fun:8080/jwsklm718/r39146cno8/5412
+#EXTINF:-1,VHockey FHD SE
+http://mytv.fun:8080/jwsklm718/r39146cno8/5417
+#EXTINF:-1,VGolf HD SE
+http://mytv.fun:8080/jwsklm718/r39146cno8/5421
+#EXTINF:-1,VFotboll SE
+http://mytv.fun:8080/jwsklm718/r39146cno8/5422
+#EXTINF:-1,VSport Premium HD SE
+http://mytv.fun:8080/jwsklm718/r39146cno8/5418
+#EXTINF:-1,Sky Sport Austria 1 FHD AT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5394
+#EXTINF:-1,Sky Sport Austria 2 FHD AT
+http://mytv.fun:8080/jwsklm718/r39146cno8/5393
+#EXTINF:-1,Fight Channel HR
+http://mytv.fun:8080/jwsklm718/r39146cno8/12383
+#EXTINF:-1,Sport Klub HD 1 HR
+http://mytv.fun:8080/jwsklm718/r39146cno8/625227
+#EXTINF:-1,Sport Klub HD 2 HR
+http://mytv.fun:8080/jwsklm718/r39146cno8/7088
+#EXTINF:-1, Sport Klub HD 3 HR
+http://mytv.fun:8080/jwsklm718/r39146cno8/7087
+#EXTINF:-1,Sport Klub FHD 1 RS
+http://mytv.fun:8080/jwsklm718/r39146cno8/53164
+#EXTINF:-1,Sport Klub FHD 2 RS
+http://mytv.fun:8080/jwsklm718/r39146cno8/5444
+#EXTINF:-1,Sport Klub HD 3 RS
+http://mytv.fun:8080/jwsklm718/r39146cno8/5443
+#EXTINF:-1,Ziggo Sport Votball HD NL
+http://mytv.fun:8080/jwsklm718/r39146cno8/5392
+#EXTINF:-1,SuperSport FHD AL
+http://mytv.fun:8080/jwsklm718/r39146cno8/682920
+#EXTINF:-1,########## United States ##########
+http://mytv.fun:8080/jwsklm718/r39146cno8/6365
+#EXTINF:-1,------- US Locals -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/677096
+#EXTINF:-1,ABC2 [Baltimore] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678105
+#EXTINF:-1,ABC2 [Atlanta] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677105
+#EXTINF:-1,ABC3 [Illinois] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678104
+#EXTINF:-1,ABC4 [Charleston] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678103
+#EXTINF:-1,ABC4 [Honolulu] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678102
+#EXTINF:-1,ABC5 [Boston] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678099
+#EXTINF:-1,ABC5 [Oklahoma] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678100
+#EXTINF:-1,ABC6 [Philadelphia] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677106
+#EXTINF:-1,ABC6 [Columbus] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678097
+#EXTINF:-1,ABC6 [Indianapolis] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678090
+#EXTINF:-1,ABC7 [New York] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/658606
+#EXTINF:-1,ABC7 [Washington DC] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678095
+#EXTINF:-1,ABC7 [Chicago IL] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677104
+#EXTINF:-1,ABC7 [Los Angeles] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677108
+#EXTINF:-1,ABC7 [San Francisco] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678094
+#EXTINF:-1,ABC7 [Buffalo] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678096
+#EXTINF:-1,ABC7 [Detroit] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677109
+#EXTINF:-1,ABC7 [Denver] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677110
+#EXTINF:-1,ABC8 [Dallas] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678091
+#EXTINF:-1,ABC8 [Hartford] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678092
+#EXTINF:-1,ABC8 [Petersburg] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678093
+#EXTINF:-1,ABC9 [Manchester] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678088
+#EXTINF:-1,ABC9 [Orlando] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678089
+#EXTINF:-1,ABC10 [Miami] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677129
+#EXTINF:-1,ABC10 [San Diego] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678106
+#EXTINF:-1,ABC10 [Sacramento] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678107
+#EXTINF:-1,ABC10 [Albany] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678108
+#EXTINF:-1,CBS2 [New York] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678114
+#EXTINF:-1,CBS2 [Los Angeles] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677113
+#EXTINF:-1,CBS46 [Atlanta GA] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677116
+#EXTINF:-1,FOX4 [Kansas City] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677111
+#EXTINF:-1,Fox25 [Boston] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677122
+#EXTINF:-1,Fox35 [Orlando] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4944
+#EXTINF:-1,Fox11 [Los Angeles] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677117
+#EXTINF:-1,Fox7 [Miami] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678068
+#EXTINF:-1,Fox5 [New York] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677119
+#EXTINF:-1,Fox5 [Atlanta] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677118
+#EXTINF:-1,NBC4 [New York] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678116
+#EXTINF:-1,NBC4 [New York] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4954
+#EXTINF:-1,NBC6 [Miami FL] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678067
+#EXTINF:-1,NBC6 [Miami FL] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678063
+#EXTINF:-1,MY33 (Miami FL) HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678064
+#EXTINF:-1,CW57 [Philadelphia] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678069
+#EXTINF:-1,CW11 [New York] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678112
+#EXTINF:-1,Atlanta Channel HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677125
+#EXTINF:-1,Univision23 [Miami] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678065
+#EXTINF:-1,------- US News -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/677099
+#EXTINF:-1,CBN HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677225
+#EXTINF:-1,News12 [Bronx] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678110
+#EXTINF:-1,News12 [Westchester] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678111
+#EXTINF:-1,Oan America News HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677237
+#EXTINF:-1,Bloomberg FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4940
+#EXTINF:-1,Bloomberg HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6360
+#EXTINF:-1,CBSN HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6342
+#EXTINF:-1,CBSN SD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4939
+#EXTINF:-1,CNBC FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683996
+#EXTINF:-1,CNBC HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4956
+#EXTINF:-1,CNBC [B] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14337
+#EXTINF:-1,CNBC World HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683879
+#EXTINF:-1,CNN FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13750
+#EXTINF:-1,CNN HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4919
+#EXTINF:-1,CNN [B] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14377
+#EXTINF:-1,CNN US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6359
+#EXTINF:-1,Fox Business FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683442
+#EXTINF:-1,Fox Business HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683878
+#EXTINF:-1,Fox News HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678142
+#EXTINF:-1,Fox News HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14358
+#EXTINF:-1,Fox News [B] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14357
+#EXTINF:-1,Fox News US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4943
+#EXTINF:-1,NewsMax HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683338
+#EXTINF:-1,CBC New Network FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683887
+#EXTINF:-1,MSNBC FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13738
+#EXTINF:-1,MSNBC HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14398
+#EXTINF:-1,ABC News Feed HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6364
+#EXTINF:-1,------- US Sports -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/677100
+#EXTINF:-1,DAZN HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683505
+#EXTINF:-1,beIN Sports FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13759
+#EXTINF:-1,beiN Sports HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4902
+#EXTINF:-1,Bein Sports 11 HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677819
+#EXTINF:-1,Bein Sports 12 FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682911
+#EXTINF:-1,bein Sports Espagnol HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677144
+#EXTINF:-1,TVG Network HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678070
+#EXTINF:-1,TVG2 Network HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678071
+#EXTINF:-1,CBS Sports Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14385
+#EXTINF:-1,ESPN News HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4935
+#EXTINF:-1,ESPN FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683881
+#EXTINF:-1,ESPN HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14363
+#EXTINF:-1,ESPN 2 FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683882
+#EXTINF:-1,ESPN 2 HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677173
+#EXTINF:-1,ESPN 3 VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6708
+#EXTINF:-1,ESPN U HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677140
+#EXTINF:-1,ESPN U US
+http://mytv.fun:8080/jwsklm718/r39146cno8/33498
+#EXTINF:-1,ESPN Sec Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/32382
+#EXTINF:-1,ESPN Deportes HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677142
+#EXTINF:-1,Fox Sports HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14562
+#EXTINF:-1,Fox Sports 1 HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/137256
+#EXTINF:-1,Fox Sports 1 US
+http://mytv.fun:8080/jwsklm718/r39146cno8/63735
+#EXTINF:-1,Fox Sports 2 HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/494259
+#EXTINF:-1,Fox Sports 2 US
+http://mytv.fun:8080/jwsklm718/r39146cno8/63365
+#EXTINF:-1,Fox Sports Soccer Plus HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677143
+#EXTINF:-1,Fox Sports Prime Ticket HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677149
+#EXTINF:-1,Sportsman HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677145
+#EXTINF:-1,Stadium HD Original US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677146
+#EXTINF:-1,BTN Sports HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677147
+#EXTINF:-1,BTN Sports US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4884
+#EXTINF:-1,MSG HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/623146
+#EXTINF:-1,MSG 2 VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677150
+#EXTINF:-1,Longhorn Network HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/659778
+#EXTINF:-1,UFC Fight Pass FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/16617
+#EXTINF:-1,UFC 24/7 FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677822
+#EXTINF:-1,PPV UFC [Early Prelims] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677823
+#EXTINF:-1,PPV 1 UFC [Prelims] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677130
+#EXTINF:-1,PPV 2 UFC [Main Card] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677821
+#EXTINF:-1,PPV 3 UFC [Main Card] FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677824
+#EXTINF:-1,PPV 4 UFC [Main Card] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677825
+#EXTINF:-1,PPV UFC [Post Fight Conference] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677826
+#EXTINF:-1,PPV Bellator [Prelims] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683267
+#EXTINF:-1,PPV Bellator [Main Card] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683268
+#EXTINF:-1,Fight Network FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13748
+#EXTINF:-1,WWE Network FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683883
+#EXTINF:-1,WWE Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14404
+#EXTINF:-1,WWE Network [B] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6347
+#EXTINF:-1,Fight Sport US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14361
+#EXTINF:-1,NBA HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6355
+#EXTINF:-1,NBA LP1 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/681995
+#EXTINF:-1,NBA LP2 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/681996
+#EXTINF:-1,NBA LP3 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/681997
+#EXTINF:-1,NBA LP4 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682012
+#EXTINF:-1,NBA LP5 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682013
+#EXTINF:-1,NBA LP6 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682000
+#EXTINF:-1,NBA LP7 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682001
+#EXTINF:-1,NBA LP8 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682002
+#EXTINF:-1,NBA LP9 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682003
+#EXTINF:-1,NBA LP10 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682004
+#EXTINF:-1,NBA LP11 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682005
+#EXTINF:-1,NBA LP12 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682006
+#EXTINF:-1,NBA LP13 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682007
+#EXTINF:-1,NBA LP14 [Match Time] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682008
+#EXTINF:-1,MAV TV HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677152
+#EXTINF:-1,MLB StrikeZone HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678087
+#EXTINF:-1,MLB Network FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4868
+#EXTINF:-1,MLB Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14402
+#EXTINF:-1,MLB Live US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4867
+#EXTINF:-1,MLB1 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678076
+#EXTINF:-1,MLB2 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678073
+#EXTINF:-1,MLB3 [Match Time] VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678074
+#EXTINF:-1,MLB4 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678075
+#EXTINF:-1,MLB5 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678077
+#EXTINF:-1,MLB6 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678078
+#EXTINF:-1,MLB7 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678072
+#EXTINF:-1,MLB8 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678079
+#EXTINF:-1,MLB9 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678080
+#EXTINF:-1,MLB10 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678081
+#EXTINF:-1,MLB11 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678082
+#EXTINF:-1,MLB12 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678083
+#EXTINF:-1,MLB13 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678084
+#EXTINF:-1,MLB14 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678085
+#EXTINF:-1,MLB15 [Match Time] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678086
+#EXTINF:-1,NESN HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/34415
+#EXTINF:-1,NESN+ HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677154
+#EXTINF:-1,Big Ten HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6361
+#EXTINF:-1,Tennis Channel FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683506
+#EXTINF:-1,Tennis Channel HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/7084
+#EXTINF:-1,Golf Channel HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6340
+#EXTINF:-1,Eleven Sports HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677155
+#EXTINF:-1,Redbull TV FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683995
+#EXTINF:-1,NBC Golf FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13753
+#EXTINF:-1,NBC Golf US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14410
+#EXTINF:-1,NBC Golf HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4953
+#EXTINF:-1,NBC Sports Network FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14403
+#EXTINF:-1,NBC Sports Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4952
+#EXTINF:-1,NBC Sports Network HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677133
+#EXTINF:-1,NBC Sports Bay Area HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677158
+#EXTINF:-1,NBC Sports Boston FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677159
+#EXTINF:-1,NBC Sports California FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677160
+#EXTINF:-1,NBC Sports Chicago HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677161
+#EXTINF:-1,NBC Sports Plus Chicago VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677162
+#EXTINF:-1,NBC Sports Philadelphia HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677163
+#EXTINF:-1,NBC Sports Philadelphia US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677164
+#EXTINF:-1,NBC Sports Washington HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677165
+#EXTINF:-1,Fox Sports [OHIO Plus] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677170
+#EXTINF:-1,Fox Sports North HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14355
+#EXTINF:-1,Fox Sports Tennessee HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677174
+#EXTINF:-1,Fox Sports Ohio HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683441
+#EXTINF:-1,Fox Sports [San Diego] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677172
+#EXTINF:-1,Fox Sports [Midwest] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677166
+#EXTINF:-1,Fox Sports Carolina HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677128
+#EXTINF:-1,Fox Soccer Plus HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14408
+#EXTINF:-1,Fox Deportes HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/494543
+#EXTINF:-1,NFL Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14329
+#EXTINF:-1,NFL HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4917
+#EXTINF:-1,NFL RedZone FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683880
+#EXTINF:-1,NFL RedZone HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683504
+#EXTINF:-1,NFL RedZone HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/53157
+#EXTINF:-1,NFL1 HD [Match Time] US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677827
+#EXTINF:-1,NFL2 HD [Match Time] US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677828
+#EXTINF:-1,NFL3 HD [Match Time] US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677829
+#EXTINF:-1,NFL4 HD [Match Time] US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677830
+#EXTINF:-1,NFL5 HD [Match Time] US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677831
+#EXTINF:-1,NFL6 HD [Match Time] US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677832
+#EXTINF:-1,NFL7 HD [Match Time] US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677833
+#EXTINF:-1,NHL Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4875
+#EXTINF:-1,TSN 1 HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6353
+#EXTINF:-1,TSN 2 HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6352
+#EXTINF:-1,TSN 3 HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6351
+#EXTINF:-1,TSN 4 HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/679808
+#EXTINF:-1,TSN 5 HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6349
+#EXTINF:-1,PAC-12 [Los Angeles] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677124
+#EXTINF:-1,PAC-12 Oregon HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13752
+#EXTINF:-1,PAC-12 Oregon US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4863
+#EXTINF:-1,Spectrum Sportsnet La Dodgers FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/682937
+#EXTINF:-1,Spectrum Sportsnet LA HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677153
+#EXTINF:-1,SNY HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677151
+#EXTINF:-1,Sportsnet West HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4861
+#EXTINF:-1,Sportsnet [SouthWest] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14407
+#EXTINF:-1,Sportsnet 360 HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4915
+#EXTINF:-1,Sportsnet Ontario HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14317
+#EXTINF:-1,Sportsnet Ontario US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14406
+#EXTINF:-1,Willow Cricket HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677818
+
+#EXTINF:-1,------- US Movies -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/677097
+#EXTINF:-1,HBO HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4923
+#EXTINF:-1,HBO US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14350
+#EXTINF:-1,HBO Family HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13741
+#EXTINF:-1,HBO Signature FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13761
+#EXTINF:-1,HBO Signature HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6343
+#EXTINF:-1,HBO Comedy FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4921
+#EXTINF:-1,HBO Comedy HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13762
+#EXTINF:-1,HBO Zone FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4922
+#EXTINF:-1,TBS FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677201
+#EXTINF:-1,AMC HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4959
+#EXTINF:-1,AMC US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6363
+#EXTINF:-1,TCM HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677203
+#EXTINF:-1,Freeform HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677202
+#EXTINF:-1,Retro Plex HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677233
+#EXTINF:-1,Showtime HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4926
+#EXTINF:-1,Showtime [West] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678716
+#EXTINF:-1,Showtime 2 FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677213
+#EXTINF:-1,Showtime Showcase HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4891
+#EXTINF:-1,Showtime Family Zone HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677205
+#EXTINF:-1,Showtime Next FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677206
+#EXTINF:-1,Showtime Women FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677212
+#EXTINF:-1,Showtime Extreme FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677214
+#EXTINF:-1,SHO×BET* FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677215
+#EXTINF:-1,Cozi TV US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677207
+#EXTINF:-1,LMN/Lifetime Movies HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/676924
+#EXTINF:-1,Starz FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677209
+#EXTINF:-1,Starz [East] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678449
+#EXTINF:-1,Starz [East] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4895
+#EXTINF:-1,Starz [West] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678450
+#EXTINF:-1,Starz In Black FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678446
+#EXTINF:-1,Starz In Black [East] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678448
+#EXTINF:-1,Starz In Black [West] FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678447
+#EXTINF:-1,Starz Encore US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4896
+#EXTINF:-1,Starz Encore Suspense HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677208
+#EXTINF:-1,Starz Encore Classic HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677210
+#EXTINF:-1,Starz Kids & Family FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677211
+#EXTINF:-1,Starz Cinema FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4898
+#EXTINF:-1,Starz Comedy FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4899
+#EXTINF:-1,Starz Edge US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4897
+#EXTINF:-1,Epix HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677216
+#EXTINF:-1,Epix Hits FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677217
+#EXTINF:-1,Cinemax [West] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4914
+#EXTINF:-1,Cinemax [East] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4912
+#EXTINF:-1,CineMax East HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14380
+#EXTINF:-1,Action Max FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4869
+#EXTINF:-1,5Star Max HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4911
+#EXTINF:-1,TNT FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4876
+#EXTINF:-1,TNT HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6354
+#EXTINF:-1,Paramount Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677220
+#EXTINF:-1,Sony Movie Channel HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677222
+#EXTINF:-1,Hallmark FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4889
+#EXTINF:-1,Hallmark Movies & Mysteries FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13746
+#EXTINF:-1,Hallmark Drama FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683885
+#EXTINF:-1,Hallmark Drama HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/648287
+#EXTINF:-1,FX Movie Channel HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677221
+#EXTINF:-1,FX FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13763
+#EXTINF:-1,FX HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4942
+#EXTINF:-1,FXX FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13756
+#EXTINF:-1,FXX HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14353
+#EXTINF:-1,INSP HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/676923
+#EXTINF:-1,Me TV VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/678118
+#EXTINF:-1,IFC HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13739
+#EXTINF:-1,TBS HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4908
+#EXTINF:-1,Comet TV HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677224
+#EXTINF:-1,Antenna TV VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677223
+#EXTINF:-1,Sundance TV FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/676927
+#EXTINF:-1,Adult Swim [East] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/676925
+#EXTINF:-1,------- US Entertainment -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/677101
+#EXTINF:-1,BBC America US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14392
+#EXTINF:-1,Fox FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13757
+#EXTINF:-1,Fox HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4948
+#EXTINF:-1,ABC HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4925
+#EXTINF:-1,MTV HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14342
+#EXTINF:-1,VH1 HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6753
+#EXTINF:-1,VH1 US
+http://mytv.fun:8080/jwsklm718/r39146cno8/11254
+#EXTINF:-1,Comedy Central HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4882
+#EXTINF:-1,Comedy Central US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13823
+#EXTINF:-1,Justice Central FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/679742
+#EXTINF:-1,Syfy HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/648340
+#EXTINF:-1,E! FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4951
+#EXTINF:-1,E! HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14365
+#EXTINF:-1,USA Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4901
+#EXTINF:-1,Bravo HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4883
+#EXTINF:-1,Bravo [B] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/679201
+#EXTINF:-1,Lifetime HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14343
+#EXTINF:-1,A&E FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4960
+#EXTINF:-1,A&E HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14399
+#EXTINF:-1,AWE FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677226
+#EXTINF:-1,HGTV HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14348
+#EXTINF:-1,HGTV US
+http://mytv.fun:8080/jwsklm718/r39146cno8/10218
+#EXTINF:-1,OutSide TV HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/659779
+#EXTINF:-1,OWN HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13760
+#EXTINF:-1,OWN HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14326
+#EXTINF:-1,TLC FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13734
+#EXTINF:-1,TLC HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14397
+#EXTINF:-1,TLC US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4924
+#EXTINF:-1,Fashion TV FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14362
+#EXTINF:-1,TRU TV HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677227
+#EXTINF:-1,TV Land Classic HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/655120
+#EXTINF:-1,Reelz Channel HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/51014
+#EXTINF:-1,WE TV FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677228
+#EXTINF:-1,The Blaze VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677229
+#EXTINF:-1,Fuse HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/676921
+#EXTINF:-1,Oxygen HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/51015
+#EXTINF:-1,BounceTV US
+http://mytv.fun:8080/jwsklm718/r39146cno8/638798
+#EXTINF:-1,Buzzr US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677230
+#EXTINF:-1,Ion TV HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677232
+#EXTINF:-1,TV One FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677234
+#EXTINF:-1,El Rey Network US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13758
+#EXTINF:-1,El Rey Network HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14364
+#EXTINF:-1,CBS HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6348
+#EXTINF:-1,CBS US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4885
+#EXTINF:-1,BET HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4958
+#EXTINF:-1,Bet Her HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683180
+#EXTINF:-1,Bet Her HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13764
+#EXTINF:-1,CW HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4955
+#EXTINF:-1,CMT HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14383
+#EXTINF:-1,GSN HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14351
+#EXTINF:-1,ME TV US
+http://mytv.fun:8080/jwsklm718/r39146cno8/676922
+#EXTINF:-1,TBN VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/679743
+#EXTINF:-1,------- US Documentary -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/677098
+#EXTINF:-1,Discovery Science FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4887
+#EXTINF:-1,Discovery Channel HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14373
+#EXTINF:-1,Discovery Velocity HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14371
+#EXTINF:-1,Discovery Life HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4933
+#EXTINF:-1,Discovery ID HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/674583
+#EXTINF:-1,Discovery Family HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14396
+#EXTINF:-1,Destination America FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/17640
+#EXTINF:-1,History FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14347
+#EXTINF:-1,History HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4880
+#EXTINF:-1,National Geographic FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4881
+#EXTINF:-1,National Geographic HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14339
+#EXTINF:-1,Nat Geo Wild FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13745
+#EXTINF:-1,Animal Planet HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14393
+#EXTINF:-1,Animal Planet [B] HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/6362
+#EXTINF:-1,Crime & Investigation HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4879
+#EXTINF:-1,Diy Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/675417
+#EXTINF:-1,Food Network [East] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14359
+#EXTINF:-1,Food Network [West] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4949
+#EXTINF:-1,Cooking Channel HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683443
+#EXTINF:-1,Motortrend HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677157
+#EXTINF:-1,Outdoor Channel HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14325
+#EXTINF:-1,Travel Channel FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/32381
+#EXTINF:-1,Tastemade HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677219
+#EXTINF:-1,The Weather Channel HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683444
+#EXTINF:-1,NASA VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4941
+#EXTINF:-1,American Heroes HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677204
+#EXTINF:-1,Univision HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683445
+#EXTINF:-1,Viceland HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/667813
+#EXTINF:-1,World Fishing Network HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/679668
+#EXTINF:-1,------- US Kids -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/677102
+#EXTINF:-1,Cartoon Network FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/4886
+#EXTINF:-1,Cartoon Network HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14387
+#EXTINF:-1,Disney Channel HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14369
+#EXTINF:-1,Disney Junior HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/675522
+#EXTINF:-1,Disney XD FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14368
+#EXTINF:-1,Disney XD HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14367
+#EXTINF:-1,Nick FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/13744
+#EXTINF:-1,Nick HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/14327
+#EXTINF:-1,Nickelodeon [West] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/638822
+#EXTINF:-1,Universal Kids HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/677236
+#EXTINF:-1,------- US Music -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/683900
+#EXTINF:-1,MTV Live FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683372
+#EXTINF:-1,MTV Classic VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683899
+#EXTINF:-1,Revolt FHD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/659781
+#EXTINF:-1,BET Soul US
+http://mytv.fun:8080/jwsklm718/r39146cno8/661091
+#EXTINF:-1,Music Choice 90s VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683902
+#EXTINF:-1,Music Alternative VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683903
+#EXTINF:-1,Music Choice Brit Hits VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683904
+#EXTINF:-1,Music Choice Dance/EDM VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683905
+#EXTINF:-1,Music Choice Hip-Hop & R&B VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683906
+#EXTINF:-1,Music Choice R&B Soul VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683909
+#EXTINF:-1,Music Choice Pop Hits VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683907
+#EXTINF:-1,Music Choice Rock VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683911
+#EXTINF:-1,Music Choice Teen Beats VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683913
+#EXTINF:-1,Music Choice Y2K VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/683914
+
+#EXTINF:-1,########## Canada ##########
+http://mytv.fun:8080/jwsklm718/r39146cno8/8138
+#EXTINF:-1,------- Main & Regional -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/679722
+#EXTINF:-1,CBC Vancouver HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632774
+#EXTINF:-1,CBC Vancouver CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17786
+#EXTINF:-1,CBC Toronto HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632775
+#EXTINF:-1,CBC Toronto CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632734
+#EXTINF:-1,CBC Montreal HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37104
+#EXTINF:-1,CBC Montreal CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17789
+#EXTINF:-1,CBC Ottawa HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632776
+#EXTINF:-1,CBC Ottawa CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17787
+#EXTINF:-1,CBC Winnipeg HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37100
+#EXTINF:-1,CBC Calgary CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/665600
+#EXTINF:-1,CBC French HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632778
+#EXTINF:-1,NBC [Buffalo] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632655
+#EXTINF:-1,City Vancouver CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632729
+#EXTINF:-1,CTV Vancouver HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632716
+#EXTINF:-1,CTV Toronto HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12800
+#EXTINF:-1,CTV Ottawa HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632717
+#EXTINF:-1,ICI Montreal [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17748
+#EXTINF:-1,ICI Vancouver [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632674
+#EXTINF:-1,ICI RDI HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/665603
+#EXTINF:-1,TVA Montreal HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/683404
+#EXTINF:-1,Global [Toronto] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632772
+#EXTINF:-1,Global [Vancouver] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/683392
+#EXTINF:-1,Fox HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37066
+#EXTINF:-1,Fox [West] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632694
+#EXTINF:-1,CW 11 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632757
+#EXTINF:-1,MSNBC HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632769
+#EXTINF:-1,OMNI 1 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37045
+#EXTINF:-1,OMNI 2 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37044
+#EXTINF:-1,ABC [West] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632751
+#EXTINF:-1,RDI CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53731
+#EXTINF:-1,RDS2 CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53728
+#EXTINF:-1,TV5 Quebec [FR] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53708
+#EXTINF:-1,Télé Québec [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53718
+#EXTINF:-1,Yes TV HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/624309
+#EXTINF:-1,Daystar TV HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632756
+#EXTINF:-1,Miracle FHD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632664
+#EXTINF:-1,TVO HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632613
+#EXTINF:-1,NTV HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632653
+#EXTINF:-1,Peach Tree CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632766
+#EXTINF:-1,Telefe Latino HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/665604
+
+#EXTINF:-1,------- Sports -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/679723
+#EXTINF:-1,NBA TV HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37047
+#EXTINF:-1,SportsNet World HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632635
+#EXTINF:-1,SportsNet One HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12742
+#EXTINF:-1,SportsNet [East] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12741
+#EXTINF:-1,SportsNet [West] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/624311
+#EXTINF:-1,SportsNet [West] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632764
+#EXTINF:-1,SportsNet [Ontario] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12743
+#EXTINF:-1,SportsNet Ontario CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632636
+#EXTINF:-1,SportsNet [360] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632639
+#EXTINF:-1,SportsNet Pacific CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632765
+#EXTINF:-1,TSN 1 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37023
+#EXTINF:-1,TSN 2 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632616
+#EXTINF:-1,TSN 3 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37021
+#EXTINF:-1,TSN 4 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37020
+#EXTINF:-1,TSN 5 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/679809
+#EXTINF:-1,Golf HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632687
+#EXTINF:-1,------- Movies & Series -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/679728
+#EXTINF:-1,HBO 1 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37061
+#EXTINF:-1,HBO 1 CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632682
+#EXTINF:-1,HBO 2 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632680
+#EXTINF:-1,HBO HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632679
+#EXTINF:-1,ABC Spark HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17815
+#EXTINF:-1,ABC Spark [B] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37011
+#EXTINF:-1,A&E HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632781
+#EXTINF:-1,Amc HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12779
+#EXTINF:-1,FX HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37064
+#EXTINF:-1,Fight Network HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632699
+#EXTINF:-1,Showcase HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632646
+#EXTINF:-1,Showtime [East] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/624313
+#EXTINF:-1,CTV Sci-Fi HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/676945
+#EXTINF:-1,Z-Tele [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53699
+#EXTINF:-1,MovieTime HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/676942
+#EXTINF:-1,Frissons TV CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53736
+#EXTINF:-1,Musique Plus CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53732
+#EXTINF:-1,Max [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53735
+#EXTINF:-1,Crave HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/676944
+#EXTINF:-1,Crave [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53711
+#EXTINF:-1,Crave 2 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632621
+#EXTINF:-1,Crave 3 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632620
+#EXTINF:-1,Crave 4 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632619
+#EXTINF:-1,Series+ [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53726
+#EXTINF:-1,Super Ecran1 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632631
+#EXTINF:-1,Super Ecran2 CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632630
+#EXTINF:-1,Super Ecran3 CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632629
+#EXTINF:-1,Super Ecran4 CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632628
+#EXTINF:-1,Super Ecran1 [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53725
+#EXTINF:-1,Super Ecran2 [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53724
+#EXTINF:-1,Super Ecran3 [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53723
+#EXTINF:-1,Super Ecran4 [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53722
+#EXTINF:-1,TVA Sports [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53716
+#EXTINF:-1,VRAK TV CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53705
+#EXTINF:-1,Book TV CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632741
+#EXTINF:-1,Lifetime HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632771
+#EXTINF:-1,Silver Screen Classics HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632644
+#EXTINF:-1,Paramount CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632640
+#EXTINF:-1,Super Channel Heart & Home CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632632
+
+#EXTINF:-1,------- News -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/679724
+#EXTINF:-1,Fox News HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632695
+#EXTINF:-1,BBC World News CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632744
+#EXTINF:-1,CBC News HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632753
+#EXTINF:-1,CBC News CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632736
+#EXTINF:-1,CNBC CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632728
+#EXTINF:-1,CNN International HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632727
+#EXTINF:-1,CNN International CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17778
+#EXTINF:-1,The Weather Network HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632762
+#EXTINF:-1,CITY TV Calgary CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37107
+#EXTINF:-1,CHCH HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12739
+#EXTINF:-1,BNN HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632754
+#EXTINF:-1,CTV News Network HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632718
+#EXTINF:-1,CPAC HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37076
+#EXTINF:-1,CP24 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12755
+#EXTINF:-1,CP24 [B] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37077
+#EXTINF:-1,HLN HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632677
+#EXTINF:-1,LCN CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/678483
+#EXTINF:-1,RDS Info CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53730
+#EXTINF:-1,Meteo Media CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53734
+#EXTINF:-1,------- Documentary -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/679726
+#EXTINF:-1,Discovery Channel HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/624318
+#EXTINF:-1,Discovery Science HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37073
+#EXTINF:-1,Animal Planet HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37089
+#EXTINF:-1,Nat Geo Wild HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632607
+#EXTINF:-1,HGTV FHD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/12787
+#EXTINF:-1,HGTV HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37059
+#EXTINF:-1,H2 HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632683
+#EXTINF:-1,History HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37057
+#EXTINF:-1,Casa CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53738
+#EXTINF:-1,Cottage Life HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/624320
+#EXTINF:-1,AHC CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/624321
+#EXTINF:-1,Canal D [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632740
+#EXTINF:-1,Canal Savoir CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632739
+#EXTINF:-1,Canal Savoir [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53740
+#EXTINF:-1,Cooking Channel CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632725
+#EXTINF:-1,Dtour HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632706
+#EXTINF:-1,Food Network HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632697
+#EXTINF:-1,MavTV CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632666
+#EXTINF:-1,OLN HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632652
+
+#EXTINF:-1,------- Entertainment -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/679725
+#EXTINF:-1,City Toronto HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37082
+#EXTINF:-1,E! HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632705
+#EXTINF:-1,CMT HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17780
+#EXTINF:-1,OWN HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37042
+#EXTINF:-1,OWN [B] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/17720
+#EXTINF:-1,Slice HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37036
+#EXTINF:-1,Comedy HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37079
+#EXTINF:-1,TLC HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37028
+#EXTINF:-1,BBC Canada CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632746
+#EXTINF:-1,W Network HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/624310
+#EXTINF:-1,Canada World CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632761
+#EXTINF:-1,Unis TV [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53698
+#EXTINF:-1,Zeste [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/53713
+#EXTINF:-1,Shopping Network HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/665605
+#EXTINF:-1,Bet HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632743
+#EXTINF:-1,Bravo HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632780
+#EXTINF:-1,CTV Comedy [East] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/676949
+#EXTINF:-1,Much Music HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632661
+#EXTINF:-1,Game TV HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632691
+#EXTINF:-1,GSN FHD HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632685
+#EXTINF:-1,Addik TV CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632750
+#EXTINF:-1,MTV HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632662
+
+#EXTINF:-1,------- Children -------
+http://mytv.fun:8080/jwsklm718/r39146cno8/679727
+#EXTINF:-1,TreeHouse HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37025
+#EXTINF:-1,YTV [East] HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/37013
+#EXTINF:-1,Yoopa CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53700
+#EXTINF:-1,Family Channel HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/665602
+#EXTINF:-1,Family Chrgd HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632702
+#EXTINF:-1,Family Junior HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632773
+#EXTINF:-1,Nick HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632654
+#EXTINF:-1,Cartoon Network CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632738
+#EXTINF:-1,Disney HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632710
+#EXTINF:-1,Disney JR HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632709
+#EXTINF:-1,Disney [FR] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632711
+#EXTINF:-1,Disney La Chaine CA-FR
+http://mytv.fun:8080/jwsklm718/r39146cno8/53737
+#EXTINF:-1,Diy HD CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632708
+#EXTINF:-1,TeleToon-FR [East] CA
+http://mytv.fun:8080/jwsklm718/r39146cno8/632625
+
+#EXTINF:-1,########## VIP ##########
+http://mytv.fun:8080/jwsklm718/r39146cno8/13850
+
+
+#EXTINF:-1,Fox Sports [Florida] VIP HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/18938
+#EXTINF:-1,Fox Sports Sportstime [OHIO] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/18945
+#EXTINF:-1,Fox Sports [South] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/650574
+#EXTINF:-1,Fox Sports [South East] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/18943
+#EXTINF:-1,Fox Sports [South West] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/18942
+#EXTINF:-1,Fox Sports Sun HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/18937
+#EXTINF:-1,Fox Sports [West] HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/18940
+#EXTINF:-1,Fox Sports Wisconsin HD VIP US
+http://mytv.fun:8080/jwsklm718/r39146cno8/18939
+#EXTINF:-1,Beout Sports 1 HD AR
+http://mytv.fun:8080/jwsklm718/r39146cno8/38509
+#EXTINF:-1,WGN America HD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/620791
+#EXTINF:-1,Yes Network FHD US
+http://mytv.fun:8080/jwsklm718/r39146cno8/620794
+#EXTINF:-1,Telekom Eishockey 1 FHD DE [Live During Events Only]
+http://mytv.fun:8080/jwsklm718/r39146cno8/620810
+#EXTINF:-1,Telekom Eishockey 2 FHD DE [Live During Events Only]
+http://mytv.fun:8080/jwsklm718/r39146cno8/620809
+#EXTINF:-1,Telekom Eishockey 3 FHD DE [Live During Events Only]
+http://mytv.fun:8080/jwsklm718/r39146cno8/620808
+#EXTINF:-1,Telekom Eishockey 4 FHD DE [Live During Events Only]
+http://mytv.fun:8080/jwsklm718/r39146cno8/620807
+#EXTINF:-1,Telekom Eishockey 5 FHD DE [Live During Events Only]
+http://mytv.fun:8080/jwsklm718/r39146cno8/620806
+#EXTINF:-1,Telekom Eishockey 6 FHD DE [Live During Events Only]
+http://mytv.fun:8080/jwsklm718/r39146cno8/620805
+#EXTINF:-1,Telekom Eishockey 7 FHD DE [Live During Events Only]
+http://mytv.fun:8080/jwsklm718/r39146cno8/620804
+
+#EXTINF:-1,EN | Live Concert | Gianna Nannini Hitstory 2016
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/54650.mp4
+#EXTINF:-1,EN | Live Concert | ACDC 2015
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620662.mp4
+#EXTINF:-1,EN | Live Concert | Adele  2010
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620664.mp4
+#EXTINF:-1,EN | Live Concert | ADRIANO CELENTANO 2012
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620663.mp4
+#EXTINF:-1,EN | Live Concert | Andrea Bocelli 2009
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620665.mp4
+#EXTINF:-1,EN | Live Concert | Bee Gees 1997
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620666.mp4
+#EXTINF:-1,EN | Live Concert | Bob Marley 2012
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620667.mp4
+#EXTINF:-1,EN | Live Concert | CHUCK BERRY 1978
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620668.mp4
+#EXTINF:-1,EN | Live Concert | Dalla E De Gregori Al Concerto 2011
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620669.mp4
+#EXTINF:-1,EN | Live Concert | Elvis Presley Aloha From Hawaii 1973
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620670.mp4
+#EXTINF:-1,EN | Live Concert | Eros Ramazzotti - Concerto
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620671.mp4
+#EXTINF:-1,EN | Live Concert | Gianna Nannini Tour Torino Palaolimpico 2013
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620672.mp4
+#EXTINF:-1,EN | Live Concert | I Fantastici Duetti Di Luciano Pavarotti
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620673.mp4
+#EXTINF:-1,EN | Live Concert | Ira Losco In Concert
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620674.mp4
+#EXTINF:-1,EN | Live Concert | Kylie Minogue Aphrodite Les Folies Tour 2011
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620675.mp4
+#EXTINF:-1,EN | Live Concert | Last Night 2010
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620676.mp4
+#EXTINF:-1,EN | Live Concert | Last Pink Floyd Reunion - Live 8 2005
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620677.mp4
+#EXTINF:-1,EN | Live Concert | Michael Jackson LiVE Munich 1997
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620678.mp4
+#EXTINF:-1,EN | Live Concert | Zucchero Fornaciari 2011
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/620679.mp4
+#EXTINF:-1,EN | Live Concert | Beatles Around The World 2003
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626238.mp4
+#EXTINF:-1,EN | Live Concert | Bob Marley Live Concert London Rainbow Theatre 1998
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626239.mp4
+#EXTINF:-1,EN | Live Concert | Bon Jovi  Lost Highway The Concert 2007
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626240.mp4
+#EXTINF:-1,EN | Live Concert | Clif Richard As Never Before Bold As Brass  2010
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626241.mp4
+#EXTINF:-1,EN | Live Concert | Demis Roussos: The Phenomenon 1998
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626242.mp4
+#EXTINF:-1,EN | Live Concert | George Michael  Live At Paris Opera 2014
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626243.mp4
+#EXTINF:-1,EN | Live Concert | Led Zeppelin 2003
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626244.mp4
+#EXTINF:-1,EN | Live Concert | Leona Lewis Live At Baloise Session 2010
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626245.mp4
+#EXTINF:-1,EN | Live Concert | Madonna - Sticky & Sweet Tour 2010
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626246.mp4
+#EXTINF:-1,EN | Live Concert | Michael Bolton Live At The Royal Albert Hall 2010
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626247.mp4
+#EXTINF:-1,EN | Live Concert | Queen-Live At Wembley Stadium 1986
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626248.mp4
+#EXTINF:-1,EN | Live Concert | Roy Orbison Black & White Night 1988
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626249.mp4
+#EXTINF:-1,EN | Live Concert | U2 Live At Uniondale 2018
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/626250.mp4
+#EXTINF:-1,EN | Live Concert | 12 Cellos Live At Arena Puls 2013
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629616.mp4
+#EXTINF:-1,EN | Live Concert | Al Bano - Concert Alba Iulia
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629617.mp4
+#EXTINF:-1,EN | Live Concert | Alborosie Live - Rototom Sun Splash 2012
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629618.mp4
+#EXTINF:-1,EN | Live Concert | Andre Rieu Krakow 2015
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629619.mp4
+#EXTINF:-1,EN | Live Concert | Britney Spears The Onyx Hotel Tour
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629620.mp4
+#EXTINF:-1,EN | Live Concert | Celine Dion A New Day
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629621.mp4
+#EXTINF:-1,EN | Live Concert | David Guetta Live Tomorrowland 2018
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629622.mp4
+#EXTINF:-1,EN | Live Concert | Elton John - - London - Radio 2 Live In Hyde Park (Full Concert) (HD)
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629623.mp4
+#EXTINF:-1,EN | Live Concert | Il Volo Taormina - 2014
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629624.mp4
+#EXTINF:-1,EN | Live Concert | Joe Cocker Live In Cologne (Respect Yourself) 2002
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629625.mp4
+#EXTINF:-1,EN | Live Concert | Laura Pausini Concerto Del Circo Massimo 2018
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629626.mp4
+#EXTINF:-1,EN | Live Concert | Miley Cyrus  Live 2018
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629627.mp4
+#EXTINF:-1,EN | Live Concert | Robbie Williams - BBC Radio 2 In Concert 2016
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629628.mp4
+#EXTINF:-1,EN | Live Concert | Rod Stewart - AVO Session Basel Full Concert 14 2012
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629629.mp4
+#EXTINF:-1,EN | Live Concert | Supertramp
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629630.mp4
+#EXTINF:-1,EN | Live Concert | Tomorrowland Belgium 2017
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629632.mp4
+#EXTINF:-1,EN | Live Concert | Tomorrowland Belgium  Paul Kalkbrenner 2017
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/629631.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Avril Lavigne  Live at Budokan
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649299.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Bocelli and Zanetti Night
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649300.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Chronixx live
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649301.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Def Leppard Viva Hysteria
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649302.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Eagles Concert
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649303.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Jesus Christ Superstar Live In Concert (2018)
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649304.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Paul Anka Concert
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649305.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Pink Concert
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649306.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Scorpions Live Saarbrucken
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649307.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Stevie Wonder At Last  A Wonder Summer's Night
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649308.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | The Shadows The Final Tour Live (2004)
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649309.mp4
+#EXTINF:-1,ٍٍٍEN | Live Concert | Ziggy Marley Rockpalast 2018
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649310.mp4
+#EXTINF:-1,DE | Live Concert | Boehse Onkelz memento live in berlin 2016
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649436.mkv
+#EXTINF:-1,DE | Live Concert | Die Aerzte Im Konzert Die Band Die Sie Pferd Nannten Part 1
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649437.avi
+#EXTINF:-1,DE | Live Concert | Die Aerzte Im Konzert Die Band Die Sie Pferd Nannten Part 2
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649438.avi
+#EXTINF:-1,DE | Live Concert | Die Toten Hosen Heimspiel Live in Duesseldorf GERMAN 2005
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649439.mkv
+#EXTINF:-1,DE | Live Concert | Helene Fischer das konzert aus dem kesselhaus German 2017
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649440.mkv
+#EXTINF:-1,DE | Live Concert | Herbert Groenemeyer tumult clubkonzert live berlin 2019
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/649441.mkv
+#EXTINF:-1,DE | Live Concert | Andreas Gabalier - Volksrock'n'Roller 2012
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668055.mp4
+#EXTINF:-1,DE | Live Concert | Helene Fischer - Weihnachten 2015
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668056.mp4
+#EXTINF:-1,DE | Live Concert | Helene Fischer - Farbenspiel 2013
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/668057.mp4
+#EXTINF:-1,RU | Music | Engelbert Humperdinck-LIVE 2000
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/672647.mp4
+#EXTINF:-1,EN | Music | Elvis Presley in Person-Live 1973
+http://mytv.fun:8080/movie/jwsklm718/r39146cno8/672649.mp4
+
